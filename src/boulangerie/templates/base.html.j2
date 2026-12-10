@@ -13,7 +13,8 @@
   {% if preview %}
   <div class="preview-banner" role="note">
     <div class="wrap"><strong>This is a preview.</strong> Feel free to try everything, including the forms, but
-      nothing you submit here will be kept. The real site is coming soon.</div>
+      nothing you submit here will be kept. The real site is coming soon.
+      {% if preview_note %}<br>{{ preview_note }}{% endif %}</div>
   </div>
   {% endif %}
   <header class="site-header">

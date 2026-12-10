@@ -2,11 +2,13 @@
   "@context": {
     "@language": "en",
     "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
     "citeAs": "cr:citeAs",
     "column": "cr:column",
     "conformsTo": "dct:conformsTo",
     "containedIn": "cr:containedIn",
     "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
     "data": {
       "@id": "cr:data",
       "@type": "@json"
@@ -16,6 +18,9 @@
       "@type": "@vocab"
     },
     "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
     "equivalentProperty": "cr:equivalentProperty",
     "examples": {
       "@id": "cr:examples",
@@ -23,18 +28,21 @@
     },
     "extract": "cr:extract",
     "field": "cr:field",
-    "fileObject": "cr:fileObject",
     "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
     "fileSet": "cr:fileSet",
     "format": "cr:format",
     "includes": "cr:includes",
+    "isArray": "cr:isArray",
     "isLiveDataset": "cr:isLiveDataset",
     "jsonPath": "cr:jsonPath",
     "key": "cr:key",
     "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
     "parentField": "cr:parentField",
     "path": "cr:path",
-    "rai": "http://mlcommons.org/croissant/RAI/",
     "recordSet": "cr:recordSet",
     "references": "cr:references",
     "regex": "cr:regex",
@@ -48,403 +56,898 @@
     "transform": "cr:transform"
   },
   "@type": "sc:Dataset",
+  "name": "Disease Ontology",
+  "description": "The Disease Ontology Knowledgebase (DO-KB) provides access for exploring integrated disease mechanism and feature knowledge, semantically-defined within the Human Disease Ontology, serving as a reference framework for multiscale biomedical data integration and analysis within a unifying etiology-based disease classification.",
+  "url": "https://disease-ontology.org/",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
   "citeAs": "Baron JA, Johnson CMS, Schor MA, Olley D, Nickel L, Felix V, Bello SM, Greene C, Lichenstein R, Bisordi K, Koka R, Bearer C, Macatangay R, Ada N, Ballenger K, Bliss E, Colliver L, Dobbins G, Heitzig H, Dixon S, Semesky P, Garth J, Fairchild M, Gaskin P, Zahid S, Castillo R, Edwards S, Widjaja A, Usui Y, Lynch E, Clarkson M, Detwiler T, Schriml LM (2026). The DO-KB knowledgebase 2026 update: expanding programmatic and language access. Nucleic Acids Research, 54(D1):D1425-D1436. doi: 10.1093/nar/gkaf1213. PMID:41296549.",
-  "conditionsOfAccess": "The Creative Commons Public Domain Dedication CC0 1.0 Universal license allows for the copying, modification and distribution of the Disease Ontology content without asking permission.",
   "conformsTo": "http://mlcommons.org/croissant/1.1",
-  "creator": {
-    "@type": "sc:Organization",
-    "name": "Disease Ontology"
-  },
-  "dateModified": "2026-05-30",
-  "dct:provenance": "The configured downloads page and related authoritative pages were crawled without using GitHub or any other public repository. The production OWL/OBO files, monthly releases, imports, subsets, reports, and translation PURLs advertised by the source ultimately resolve to GitHub; they were not downloaded or represented because repository sourcing was prohibited for this run. The source's first-party SPARQL documentation identifies doid.owl and doid-merged.owl as queryable graphs and describes retrieval of customized datasets. Complete subject-predicate-object CSV exports of both graphs were therefore downloaded directly from the authoritative DO-KB SPARQL endpoint. The downloaded graph exports contain 305,919 and 331,086 data rows, respectively, and identify version 2026-05-30 in their contents. All 24 same-site PDFs directly linked as DO project publications, tutorials, and curation documentation were also represented; newsletters and unrelated third-party materials were excluded. For each CSV, the exact in-band header subject,predicate,object was observed. Datatype inference sampled only the first four data lines after the header (five lines total) and conservatively assigns Text because RDF terms and literals may vary throughout each graph. No archives were downloaded. No location-oriented columns exist in the represented record sets, so no GeoCoordinates hierarchy is supported.",
-  "description": "Discover disease knowledge, search the DO's OWL and OBO etiology-based disease classification English and Spanish DAGs.",
   "distribution": [
     {
-      "@id": "file_doid_csv",
+      "@id": "file_a84f13ae940ee452",
       "@type": "cr:FileObject",
-      "contentSize": "37354678",
-      "contentUrl": "https://sparql.disease-ontology.org/?query=SELECT+%3fsubject+%3fpredicate+%3fobject+FROM+%3chttp%3a%2f%2fpurl.obolibrary.org%2fobo%2fdoid.owl%3e+WHERE+%7b+%3fsubject+%3fpredicate+%3fobject+%7d",
-      "description": "Complete triple export of the DO's primary release graph, doid.owl, retrieved from the DO-KB SPARQL endpoint.",
-      "encodingFormat": "text/csv",
-      "name": "doid.csv",
-      "sha256": "e4935054f787e80eb9eb1c18e168c85f4037f111b0378ee637b1f13dfc231e0c"
+      "name": "HumanDO.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c67c9e23b821a245c2bcb4ae1095b9ba15e6a14c873cacb7583b4ad0e52ac3ad"
     },
     {
-      "@id": "file_doid_merged_csv",
+      "@id": "file_3a805e8e3f8d23e9",
       "@type": "cr:FileObject",
-      "contentSize": "40510728",
-      "contentUrl": "https://sparql.disease-ontology.org/?query=SELECT+%3fsubject+%3fpredicate+%3fobject+FROM+%3chttp%3a%2f%2fpurl.obolibrary.org%2fobo%2fdoid%2fdoid-merged.owl%3e+WHERE+%7b+%3fsubject+%3fpredicate+%3fobject+%7d",
-      "description": "Complete triple export of the DO's merged graph, including DO and imported classes, retrieved from the DO-KB SPARQL endpoint.",
-      "encodingFormat": "text/csv",
-      "name": "doid-merged.csv",
-      "sha256": "49d092750fee920d6d09756480b27e6e260d655940fb25231f90206340e563f4"
+      "name": "HumanDO.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "4df052ccfb6711dabfdd7b4a5ae748f77879d7629628cd3dd1b7fdddcd83b19c"
     },
     {
-      "@id": "file_document_01",
+      "@id": "file_f72a656da65c0de6",
       "@type": "cr:FileObject",
-      "contentSize": "871327",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/2026NAR_gkaf1213.pdf",
-      "description": "The DO-KB knowledgebase 2026 update: expanding programmatic and language access.",
-      "encodingFormat": "application/pdf",
-      "name": "2026NAR_gkaf1213.pdf",
-      "sha256": "199e0dc35a56f77fa6797c0d34369eaa3f7af423c26184ac9da8272edd3e068f"
+      "name": "HumanDO.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "270ec30afb73474c9527ef9cd41699654c313ebe9e688267bab30dbc87a4a5cd"
     },
     {
-      "@id": "file_document_02",
+      "@id": "file_4287a94ec0f4145f",
       "@type": "cr:FileObject",
-      "contentSize": "1446213",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/2024NAR_gkad1051.pdf",
-      "description": "The DO-KB Knowledgebase: a 20-year journey developing the disease open science ecosystem.",
-      "encodingFormat": "application/pdf",
-      "name": "2024NAR_gkad1051.pdf",
-      "sha256": "ce05006ccf672d99b0a4f08c52b96c0db1cb923759af57bce32f62caba312485"
+      "name": "doid-base.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "086217905178c694c61dabf4b38e6a16ed5fc9eee8cb25c44b8df752ed17a370"
     },
     {
-      "@id": "file_document_03",
+      "@id": "file_be82030d285e7bfe",
       "@type": "cr:FileObject",
-      "contentSize": "2832706",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Schriml2023-complex.pdf",
-      "description": "Modeling the enigma of complex disease etiology.",
-      "encodingFormat": "application/pdf",
-      "name": "Schriml2023-complex.pdf",
-      "sha256": "0d32b0dbc8013cf6f9630ddfe96b651b9672ce24b827b6f59cf82ba2a2c25085"
+      "name": "doid-base.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0996ab9a21552274b3df6ab6e9fa90161b75569b02fb1618c05d24a024a83120"
     },
     {
-      "@id": "file_document_04",
+      "@id": "file_8a80145b4f8802b8",
       "@type": "cr:FileObject",
-      "contentSize": "1966399",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Baron2023_baad007.pdf",
-      "description": "Assessing resource use: a case study with the Human Disease Ontology.",
-      "encodingFormat": "application/pdf",
-      "name": "Baron2023_baad007.pdf",
-      "sha256": "f6e5e5dd1e2cd7c780da5021c100876ff3c8951774fe39b706b0f45b7037bbcf"
+      "name": "doid-base.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0ca9f207fef210bb22d96756365eff2d6795f2e49b1a2fd59dbd2eac6045b8b8"
     },
     {
-      "@id": "file_document_05",
+      "@id": "file_b7b0a7911dac8406",
       "@type": "cr:FileObject",
-      "contentSize": "1582749",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Schriml2021.pdf",
-      "description": "The Human Disease Ontology 2022 update.",
-      "encodingFormat": "application/pdf",
-      "name": "Schriml2021.pdf",
-      "sha256": "c470292a57bb330fc5c87477898390b2bb1cb263a3210e55747dec05cc59a186"
+      "name": "doid-edit.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-edit.owl",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "18319ca375bde516da9559cfcee404dc95f39138ce89e0d30b7a7f19dffc6438"
     },
     {
-      "@id": "file_document_06",
+      "@id": "file_fc9bc930c40d4cc1",
       "@type": "cr:FileObject",
-      "contentSize": "2250544",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Schriml2018.pdf",
-      "description": "Human Disease Ontology 2018 update: Classification, content and workflow expansion.",
-      "encodingFormat": "application/pdf",
-      "name": "Schriml2018.pdf",
-      "sha256": "7ce96a8fcc5bcfc64a7bf38f31b27b001f346827d5503c7935fe365bd3eb4990"
+      "name": "doid-merged.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "55097818c00f8fa7ba5811ed40228dfa595ca3b455c6559d443649a45a1d5e1c"
     },
     {
-      "@id": "file_document_07",
+      "@id": "file_64a0115ad301cb40",
       "@type": "cr:FileObject",
-      "contentSize": "382148",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Bello2018.full.pdf",
-      "description": "Disease Ontology: Improving and unifying disease annotations across species.",
-      "encodingFormat": "application/pdf",
-      "name": "Bello2018.full.pdf",
-      "sha256": "aad131cd144361ac91468574d7493b3c6f78584cd639088b4ad253133bd75514"
+      "name": "doid-merged.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f1d9046b23092322d7ac95f84b6bd06dc8113d5bbd6c999ef6c46450642273d9"
     },
     {
-      "@id": "file_document_08",
+      "@id": "file_bbd327be9f5d7903",
       "@type": "cr:FileObject",
-      "contentSize": "678356",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Schriml2015.pdf",
-      "description": "The Disease Ontology: Fostering interoperability between biological and clinical human disease-related data.",
-      "encodingFormat": "application/pdf",
-      "name": "Schriml2015.pdf",
-      "sha256": "5a5cf59c8b1a75157a28f1220b98b72b91b69cbeea102beb6b88087d9afb3459"
+      "name": "doid-merged.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "d69fb45ba626157996b3d4760b91f7da2af63e1b604f507f9d5f77ebeb81fc29"
     },
     {
-      "@id": "file_document_09",
+      "@id": "file_ab8564a46c5525ca",
       "@type": "cr:FileObject",
-      "contentSize": "1292572",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Wu2015.pdf",
-      "description": "Generating a focused view of disease ontology cancer terms for pan-cancer data integration and analysis.",
-      "encodingFormat": "application/pdf",
-      "name": "Wu2015.pdf",
-      "sha256": "a51abe485acbede2911b8cbf9fecbed6cb05707531a97c88ae9bc8c26cd9b6ad"
+      "name": "doid-non-classified.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c67c9e23b821a245c2bcb4ae1095b9ba15e6a14c873cacb7583b4ad0e52ac3ad"
     },
     {
-      "@id": "file_document_10",
+      "@id": "file_3e877f864db4d8ac",
       "@type": "cr:FileObject",
-      "contentSize": "848799",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Kibbe2015.pdf",
-      "description": "Disease Ontology 2015 update: An expanded and updated database of human diseases for linking biomedical knowledge through disease data.",
-      "encodingFormat": "application/pdf",
-      "name": "Kibbe2015.pdf",
-      "sha256": "1cb1bb96cc7c744e21f8bc2633145ce595d111b5d3843a7b17a0122a04e31447"
+      "name": "doid-non-classified.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "4df052ccfb6711dabfdd7b4a5ae748f77879d7629628cd3dd1b7fdddcd83b19c"
     },
     {
-      "@id": "file_document_11",
+      "@id": "file_d9175ccd9eb280d4",
       "@type": "cr:FileObject",
-      "contentSize": "2056130",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Schriml2012.pdf",
-      "description": "Disease Ontology: A backbone for disease semantic integration.",
-      "encodingFormat": "application/pdf",
-      "name": "Schriml2012.pdf",
-      "sha256": "009854a56a30762577a5731ac102dba32d9c90cbe7dcb720457dbc18ae46bc20"
+      "name": "doid-non-classified.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "270ec30afb73474c9527ef9cd41699654c313ebe9e688267bab30dbc87a4a5cd"
     },
     {
-      "@id": "file_document_12",
+      "@id": "file_070449805ffdec2d",
       "@type": "cr:FileObject",
-      "contentSize": "809447",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Osborne2009.pdf",
-      "description": "Annotating the human genome with Disease Ontology.",
-      "encodingFormat": "application/pdf",
-      "name": "Osborne2009.pdf",
-      "sha256": "44657dbd76f5922dcf16e008ecfc87583d34b341562f8f11fd47a99dea1bf86e"
+      "name": "doid.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f0a34ce236e3b80c9f11a6f2d3c69e042872a3648c6c401794a80681394213e3"
     },
     {
-      "@id": "file_document_13",
+      "@id": "file_bfe5a82a6b295cc6",
       "@type": "cr:FileObject",
-      "contentSize": "361644",
-      "contentUrl": "https://disease-ontology.org/media/publication-pdfs/Du2009.pdf",
-      "description": "From disease ontology to disease-ontology lite: Statistical methods to adapt a general-purpose ontology for the test of gene-ontology associations.",
-      "encodingFormat": "application/pdf",
-      "name": "Du2009.pdf",
-      "sha256": "d2c049dea54b8aa5a5c0b2b68482960a8a65b3f4867a1084ce2b61f85d644af6"
+      "name": "doid.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b208a1bc910ba681f32c1c602e2a2d8c7ae6029d2f311fc9669f3fae30f09bc6"
     },
     {
-      "@id": "file_document_14",
+      "@id": "file_c6a8ea4dc3787d42",
       "@type": "cr:FileObject",
-      "contentSize": "757699",
-      "contentUrl": "https://disease-ontology.org/media/images/tutorial/DO_Background_Tutorial_08_2019b.pdf",
-      "description": "Human Disease Ontology Background",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Background_Tutorial_08_2019b.pdf",
-      "sha256": "2827eae7cd2bbca4b174f53365608b42588b886821177f40cb13c18295daad2f"
+      "name": "doid.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f766045282299e53dc369ebf5600436b11a9b6ed1dcd3af5cc9b7b5d6b452600"
     },
     {
-      "@id": "file_document_15",
+      "@id": "file_e605c7b99dc0f8b1",
       "@type": "cr:FileObject",
-      "contentSize": "3117421",
-      "contentUrl": "https://disease-ontology.org/media/images/tutorial/DO_Website_Tutorial_08_2019b.pdf",
-      "description": "Human Disease Ontology Website Navigation",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Website_Tutorial_08_2019b.pdf",
-      "sha256": "5637381115907fdbaa3a6c43804c7f0f706974f892da68c3a99da19d74d1a4ec"
+      "name": "ext.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/ext.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "dc2ca68a16f7c86e00bc993840bf1e694be86f40383d313e10988eed8b578633"
     },
     {
-      "@id": "file_document_16",
+      "@id": "file_c625161bc3c251f9",
       "@type": "cr:FileObject",
-      "contentSize": "471030",
-      "contentUrl": "https://disease-ontology.org/media/images/tutorial/DO_Tutorial_Trees.pdf",
-      "description": "Human Disease Ontology OBO & OWL Trees",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Tutorial_Trees.pdf",
-      "sha256": "e283bc39421b60ffb077622f054fdc4a29940d288727e30b6fe516505ed4d407"
+      "name": "HumanDO.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c67c9e23b821a245c2bcb4ae1095b9ba15e6a14c873cacb7583b4ad0e52ac3ad"
     },
     {
-      "@id": "file_document_17",
+      "@id": "file_4b970492b5c8a5ca",
       "@type": "cr:FileObject",
-      "contentSize": "924068",
-      "contentUrl": "https://disease-ontology.org/media/images/tutorial/DO-KB_SPARQL_tutorial.pdf",
-      "description": "DO-KB SPARQL tutorial",
-      "encodingFormat": "application/pdf",
-      "name": "DO-KB_SPARQL_tutorial.pdf",
-      "sha256": "ba6f0196e657b04703a41a70536c7ebaaa9b406100ff842b3d09481fda287b26"
+      "name": "HumanDO.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "4df052ccfb6711dabfdd7b4a5ae748f77879d7629628cd3dd1b7fdddcd83b19c"
     },
     {
-      "@id": "file_document_18",
+      "@id": "file_75b990bbf8beb278",
       "@type": "cr:FileObject",
-      "contentSize": "1399473",
-      "contentUrl": "https://disease-ontology.org/media/images/tutorial/DO-KB_Faceted_Search_tutorial.pdf",
-      "description": "DO-KB Faceted Search tutorial",
-      "encodingFormat": "application/pdf",
-      "name": "DO-KB_Faceted_Search_tutorial.pdf",
-      "sha256": "25c0df4a2bd850d5b813c2ce436cb5d61e0b172d315614e97e983398bbbe2e79"
+      "name": "HumanDO.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "270ec30afb73474c9527ef9cd41699654c313ebe9e688267bab30dbc87a4a5cd"
     },
     {
-      "@id": "file_document_19",
+      "@id": "file_9d8db5975c1689fb",
       "@type": "cr:FileObject",
-      "contentSize": "79358",
-      "contentUrl": "https://disease-ontology.org/media/curation/DO_Style_Guide_v2019.pdf",
-      "description": "DO Style Guide",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Style_Guide_v2019.pdf",
-      "sha256": "c6f4793f70309c6d9cdbc056af3bbe3b4664c709d7747e0e3ace1039a92111b5"
+      "name": "doid-base.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "086217905178c694c61dabf4b38e6a16ed5fc9eee8cb25c44b8df752ed17a370"
     },
     {
-      "@id": "file_document_20",
+      "@id": "file_56125a3bec43d3e0",
       "@type": "cr:FileObject",
-      "contentSize": "88151",
-      "contentUrl": "https://disease-ontology.org/media/curation/Design_patterns_Inheritance.pdf",
-      "description": "Design Patterns for Method of Inheritance",
-      "encodingFormat": "application/pdf",
-      "name": "Design_patterns_Inheritance.pdf",
-      "sha256": "e780abfb99f720e718d23e7a8d4e89d9698514b305c4753ac37c95dd951685ca"
+      "name": "doid-base.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0996ab9a21552274b3df6ab6e9fa90161b75569b02fb1618c05d24a024a83120"
     },
     {
-      "@id": "file_document_21",
+      "@id": "file_e79a9f7e89c0a211",
       "@type": "cr:FileObject",
-      "contentSize": "43234",
-      "contentUrl": "https://disease-ontology.org/media/curation/DO_merges_FAQ.pdf",
-      "description": "DO merges FAQ",
-      "encodingFormat": "application/pdf",
-      "name": "DO_merges_FAQ.pdf",
-      "sha256": "c8fa7b968d69361bc674107b8544368eca1c3051868090eccd0d8997c5205cca"
+      "name": "doid-base.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0ca9f207fef210bb22d96756365eff2d6795f2e49b1a2fd59dbd2eac6045b8b8"
     },
     {
-      "@id": "file_document_22",
+      "@id": "file_5c7ca1f28b25a355",
       "@type": "cr:FileObject",
-      "contentSize": "140600",
-      "contentUrl": "https://disease-ontology.org/media/curation/DO_Cancer_Nomenclature_Definitions.pdf",
-      "description": "DO Cancer Nomenclature Definitions",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Cancer_Nomenclature_Definitions.pdf",
-      "sha256": "257466ba6e0ec15bd82983344fa4a3ccc2e605fc50851b7755300778d8dae137"
+      "name": "doid-merged.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "55097818c00f8fa7ba5811ed40228dfa595ca3b455c6559d443649a45a1d5e1c"
     },
     {
-      "@id": "file_document_23",
+      "@id": "file_4f9449b1f8ecfc85",
       "@type": "cr:FileObject",
-      "contentSize": "61868",
-      "contentUrl": "https://disease-ontology.org/media/curation/DO_Ticket_Review_Steps.pdf",
-      "description": "DO Ticket Review Steps",
-      "encodingFormat": "application/pdf",
-      "name": "DO_Ticket_Review_Steps.pdf",
-      "sha256": "a17126c4399f7123ef5b88b3a5c04027b509c2727e3de82268f4e751db9a6fff"
+      "name": "doid-merged.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f1d9046b23092322d7ac95f84b6bd06dc8113d5bbd6c999ef6c46450642273d9"
     },
     {
-      "@id": "file_document_24",
+      "@id": "file_b84de0cb45466be1",
       "@type": "cr:FileObject",
-      "contentSize": "517417",
-      "contentUrl": "https://disease-ontology.org/media/images/DO_ROBOT.pdf",
-      "description": "ROBOT in the DO project",
-      "encodingFormat": "application/pdf",
-      "name": "DO_ROBOT.pdf",
-      "sha256": "6dd00f070be36eb4af3c5240dad0646af2c192cc43f1cf6b482379905ab6137b"
+      "name": "doid-merged.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "d69fb45ba626157996b3d4760b91f7da2af63e1b604f507f9d5f77ebeb81fc29"
+    },
+    {
+      "@id": "file_179c1fc88948979d",
+      "@type": "cr:FileObject",
+      "name": "doid-non-classified.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c67c9e23b821a245c2bcb4ae1095b9ba15e6a14c873cacb7583b4ad0e52ac3ad"
+    },
+    {
+      "@id": "file_51d44acd802db186",
+      "@type": "cr:FileObject",
+      "name": "doid-non-classified.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "4df052ccfb6711dabfdd7b4a5ae748f77879d7629628cd3dd1b7fdddcd83b19c"
+    },
+    {
+      "@id": "file_6cccf2eb38a29209",
+      "@type": "cr:FileObject",
+      "name": "doid-non-classified.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "270ec30afb73474c9527ef9cd41699654c313ebe9e688267bab30dbc87a4a5cd"
+    },
+    {
+      "@id": "file_095a2e144882ebc3",
+      "@type": "cr:FileObject",
+      "name": "doid.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f0a34ce236e3b80c9f11a6f2d3c69e042872a3648c6c401794a80681394213e3"
+    },
+    {
+      "@id": "file_4a64343a11f4742b",
+      "@type": "cr:FileObject",
+      "name": "doid.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b208a1bc910ba681f32c1c602e2a2d8c7ae6029d2f311fc9669f3fae30f09bc6"
+    },
+    {
+      "@id": "file_03c3f6918d0c9532",
+      "@type": "cr:FileObject",
+      "name": "doid.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f766045282299e53dc369ebf5600436b11a9b6ed1dcd3af5cc9b7b5d6b452600"
+    },
+    {
+      "@id": "file_bde5491dbb462a5b",
+      "@type": "cr:FileObject",
+      "name": "DO_AGR_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "8224fda08a0fcabd87ddcf70486f8509a385deeb4532592a0a66ab50bada73f7"
+    },
+    {
+      "@id": "file_0c30967f55bca89d",
+      "@type": "cr:FileObject",
+      "name": "DO_AGR_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "5fadadadedd31104a9b7aaa55020d535e83936d96b985036e29cf8b04aa21fdb"
+    },
+    {
+      "@id": "file_c4139e3625eaca0b",
+      "@type": "cr:FileObject",
+      "name": "DO_AGR_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "a0de3d00a62ce8223d7cfb4b45a2903ab9beb860997cc4d1a17af5dbd1211063"
+    },
+    {
+      "@id": "file_21e08c15f6a9956e",
+      "@type": "cr:FileObject",
+      "name": "DO_CFDE_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "ccba5ac8518f7ae3bc5c7965456c1b1b2b4ce5516b87ab4f9600e6dc1d9f73de"
+    },
+    {
+      "@id": "file_1c55820c2be9d0e0",
+      "@type": "cr:FileObject",
+      "name": "DO_CFDE_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "8bdf00f20eb3feb1d684adf55285dc4bb2b6db6e8e12cb27891fb90e6704aef8"
+    },
+    {
+      "@id": "file_8d42d45689e43c7a",
+      "@type": "cr:FileObject",
+      "name": "DO_CFDE_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "3dde274521c07e3fc772b3d6b60074600a153dbc24aa154695e324b83f7fd705"
+    },
+    {
+      "@id": "file_7698bbc661ca3921",
+      "@type": "cr:FileObject",
+      "name": "DO_FlyBase_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "beb914ae8ed1425543e7a4efacde21ce880ee8c2eb02812f08e21704a8baa63d"
+    },
+    {
+      "@id": "file_c57c502191c1d3fd",
+      "@type": "cr:FileObject",
+      "name": "DO_FlyBase_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "50e8b37fd1496534630e58e97f0494c74894e2c842066081a8c0b793001f83a1"
+    },
+    {
+      "@id": "file_bafda0010b9209d7",
+      "@type": "cr:FileObject",
+      "name": "DO_FlyBase_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b9b6750635ec8585213fc9f7e8ce373ac519ec4737d9cf86b513f451442634d4"
+    },
+    {
+      "@id": "file_63eb9ce3f8cf1b1c",
+      "@type": "cr:FileObject",
+      "name": "DO_GXD_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "bae93d05e20605f71207b2f06c5a2ab79781ad5ac8275f199151e11c47047780"
+    },
+    {
+      "@id": "file_0cc75d193ba2a9fa",
+      "@type": "cr:FileObject",
+      "name": "DO_GXD_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b117e74c3c3ca9e2fdd72ae7e0b5179c14c5956665f9c2fec59ee5a31ff31fce"
+    },
+    {
+      "@id": "file_ed9bac36036cf13c",
+      "@type": "cr:FileObject",
+      "name": "DO_GXD_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "a5ee50cb94a11593601223eff1f3ec2a72b47062ae6f3bc59712d5ef85b9d71d"
+    },
+    {
+      "@id": "file_35966928427b769f",
+      "@type": "cr:FileObject",
+      "name": "DO_IEDB_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "601837a2686689ca48bb5adc0f7ef9946002304fe002c3f1d1a4733d8cd74346"
+    },
+    {
+      "@id": "file_73cc853be6799251",
+      "@type": "cr:FileObject",
+      "name": "DO_IEDB_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "2c4136e93e860d194229598976ce3f16e254b85f1c104715c6cb1244eec514d3"
+    },
+    {
+      "@id": "file_c01f85825bfbe06d",
+      "@type": "cr:FileObject",
+      "name": "DO_IEDB_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "7b39ba52456474dd4035a68b7368249722170962decf5f1bc4c2cbde26548f60"
+    },
+    {
+      "@id": "file_4444d68f0959a992",
+      "@type": "cr:FileObject",
+      "name": "DO_MGI_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c536f343387908bc6d45434762d56905e9ac1a43f445388dd348630b9db508ba"
+    },
+    {
+      "@id": "file_b73ef82774032ff1",
+      "@type": "cr:FileObject",
+      "name": "DO_MGI_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "3236628954a9db0737876fee69acec99c7b9c79d9f23722f0f1e22a71b0117e3"
+    },
+    {
+      "@id": "file_7c9650b01f2522ee",
+      "@type": "cr:FileObject",
+      "name": "DO_MGI_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "9420e249d3a462aeaeb6ee0fbec7cee04c51ad54b1579ac5ae0e917859e45a81"
+    },
+    {
+      "@id": "file_d06b452e6758b58b",
+      "@type": "cr:FileObject",
+      "name": "DO_RAD_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "ade9813d0b910a5d9c9c6c86eb8d16734a95a41c695184db763983a26e650791"
+    },
+    {
+      "@id": "file_7809f202cb467dc8",
+      "@type": "cr:FileObject",
+      "name": "DO_RAD_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "461444a6f8d45885b4d58c4387c4465ba6aae728acaa34a03f3b2f74abb8f25a"
+    },
+    {
+      "@id": "file_15dca78947305c5b",
+      "@type": "cr:FileObject",
+      "name": "DO_RAD_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f4b827aae9d9cb77ae4f0818ff3e23ec9e80c914d9ec9c76d94d3e4c2a1d0d1f"
+    },
+    {
+      "@id": "file_3ec5a28f233be932",
+      "@type": "cr:FileObject",
+      "name": "DO_cancer_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "abb07d906e285344ec5b6a459eddf0bce40f38e454610971f9d167ea8926cfc9"
+    },
+    {
+      "@id": "file_123407d138383cbd",
+      "@type": "cr:FileObject",
+      "name": "DO_cancer_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "76e42d03b1acea7236557675d92ee22935b9db676b79f3d8944ef22ba161a414"
+    },
+    {
+      "@id": "file_4dd6a6d8f9b0d40f",
+      "@type": "cr:FileObject",
+      "name": "DO_cancer_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "53f040d6b0cea68294a3c0f4fbcefd5efce4e2353d04a7d84b7522dbb01ef9f8"
+    },
+    {
+      "@id": "file_e8fa543470547e4e",
+      "@type": "cr:FileObject",
+      "name": "DO_childhood_cancer_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "9e090d5f0671a2369580682d8d0bdff5a0df6885256fddca14da859662bde089"
+    },
+    {
+      "@id": "file_6e5bb54307fe6094",
+      "@type": "cr:FileObject",
+      "name": "DO_childhood_cancer_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "e45e6d6f73c11ffb67ece7536d8a68cbf4a2d416c568f323f239e5022550a14e"
+    },
+    {
+      "@id": "file_a55e38605039058f",
+      "@type": "cr:FileObject",
+      "name": "DO_childhood_cancer_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "f83ef374496376f96e67260a2e5d7643bf353eef1f3fb837427afc5caae4dce2"
+    },
+    {
+      "@id": "file_bba8ddc076bfe1c9",
+      "@type": "cr:FileObject",
+      "name": "DO_infectious_disease_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "698f0c553915bb0cc1b0b3fc732f01551d2b4642133764bda43d31d958e7a44e"
+    },
+    {
+      "@id": "file_98d75f6d261cb98c",
+      "@type": "cr:FileObject",
+      "name": "DO_infectious_disease_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "9e4cb8165fb8d81f1ac8df38b23aae0e061d30b601af075fced53bec59531d26"
+    },
+    {
+      "@id": "file_cdf6f29fecb79231",
+      "@type": "cr:FileObject",
+      "name": "DO_infectious_disease_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "50d5bf35d7454a11e67d4605d386e13eeb0b4412c78c3824d304a7e486d205aa"
+    },
+    {
+      "@id": "file_97496a49f4d30849",
+      "@type": "cr:FileObject",
+      "name": "DO_rare_slim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "a124984ef3bb73512d1f625776889e797a57aa9863464a9bfcadb1d0b97aa9f5"
+    },
+    {
+      "@id": "file_31b2dbc34f7043f9",
+      "@type": "cr:FileObject",
+      "name": "DO_rare_slim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b4953e7bf42e452030d10d73cb177b3dbe63b9520e489fc06c4099a37c85f565"
+    },
+    {
+      "@id": "file_f46e0bc02028549a",
+      "@type": "cr:FileObject",
+      "name": "DO_rare_slim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "d76a6ad5c2ee38b000ded9b5e8431219c6014e5c9a485f5f9940e3c7c52e8446"
+    },
+    {
+      "@id": "file_7f14f8049b9157db",
+      "@type": "cr:FileObject",
+      "name": "GOLD.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "627d2d1921fd7aa35dbb45499454c0e289648fc58fff174bafcbf78574df1f00"
+    },
+    {
+      "@id": "file_6e62869f4ffbacb8",
+      "@type": "cr:FileObject",
+      "name": "GOLD.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "447a1435dba448f9a5edcf284446f57b4b23611b42bc373d580fa92c2b8d2f9b"
+    },
+    {
+      "@id": "file_591415ecba9b8622",
+      "@type": "cr:FileObject",
+      "name": "GOLD.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "572e76a2a7e1c03c7b1addaf978e1b236ad4df34f5b7c013f6aafa4e2c091daa"
+    },
+    {
+      "@id": "file_12bd4c06c41ea0ea",
+      "@type": "cr:FileObject",
+      "name": "NCIthesaurus.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "9aeee25d45e2cd132c4feaac140817a933d986c4d4bdb65683d2a5fcf75c513b"
+    },
+    {
+      "@id": "file_e8fcc245ff9562b3",
+      "@type": "cr:FileObject",
+      "name": "NCIthesaurus.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "2104136675c4f58ca623c94ca4c7e7a56dbd1dfcf6518ca9d1472317ba08efc4"
+    },
+    {
+      "@id": "file_ac612721a24d4322",
+      "@type": "cr:FileObject",
+      "name": "NCIthesaurus.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0c5f03445a330c795a0d0310067f841f54079a61fbe6b3757fadd64c7cfed8d2"
+    },
+    {
+      "@id": "file_99ecaa05e5b55f39",
+      "@type": "cr:FileObject",
+      "name": "TopNodes_DOcancerslim.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "16be784b7a091d0f0b0ea2ecb52bda1485f4ebbfbad05a2b656ccbba66df35f9"
+    },
+    {
+      "@id": "file_f26663d2038ff33c",
+      "@type": "cr:FileObject",
+      "name": "TopNodes_DOcancerslim.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "5f4b27fb8513f610af2d3db6b9d6c5eab92e10d05c841f34e152bc341f3f474b"
+    },
+    {
+      "@id": "file_d23ef0fd02268893",
+      "@type": "cr:FileObject",
+      "name": "TopNodes_DOcancerslim.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b0972e8e4196d8f5497de6b377f722cea77be6d923a4def56182ec88674a58cc"
+    },
+    {
+      "@id": "file_956ac5d64a3c76d7",
+      "@type": "cr:FileObject",
+      "name": "gram-negative_bacterial_infectious_disease.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "25e203bedb4c8d2e73c40d215875daddabc6359c742187c6addd982782a2d515"
+    },
+    {
+      "@id": "file_84a8c69e5a815a05",
+      "@type": "cr:FileObject",
+      "name": "gram-negative_bacterial_infectious_disease.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "4e343bab191f553af403872d179352db0b00a4969c747c6c33d76393d586c0e5"
+    },
+    {
+      "@id": "file_96e440f7eb6ebb41",
+      "@type": "cr:FileObject",
+      "name": "gram-negative_bacterial_infectious_disease.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "55019a9021ff2e64ef7866c84687e9583271c1b2c10439b39577956958f880d4"
+    },
+    {
+      "@id": "file_a9215f2ec4bb1759",
+      "@type": "cr:FileObject",
+      "name": "gram-positive_bacterial_infectious_disease.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "a13bd72a084222ec590cbe4a9c7295105fea71667a5251dd632488daad27e3d7"
+    },
+    {
+      "@id": "file_f1122d288734d13f",
+      "@type": "cr:FileObject",
+      "name": "gram-positive_bacterial_infectious_disease.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "607ea0bf2cc348693e2b855d09b4349aa509ea0eb259183589eec84118fac1d6"
+    },
+    {
+      "@id": "file_49ac41b9d59cc08c",
+      "@type": "cr:FileObject",
+      "name": "gram-positive_bacterial_infectious_disease.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "d751d07a4d8a657193d57ad22d7ac1752120b336c7e7a084233dd106281dcef3"
+    },
+    {
+      "@id": "file_3bf8a694fd7b8ec8",
+      "@type": "cr:FileObject",
+      "name": "sexually_transmitted_infectious_disease.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "2d5281563f7b85066c340e42ce958913e2d38f58c82bc321b4b1b23cdf82582a"
+    },
+    {
+      "@id": "file_09f4bef40878ee5f",
+      "@type": "cr:FileObject",
+      "name": "sexually_transmitted_infectious_disease.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "97cc05d35d751949e13ccf70f2b0ea1fe4aa0f195c6496a44aef76e5d008e28e"
+    },
+    {
+      "@id": "file_3d97b22fdf6feef1",
+      "@type": "cr:FileObject",
+      "name": "sexually_transmitted_infectious_disease.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "5555278d3bfeb4c11828611476331cb74be8c200f209023a7f7eafebc2f1c54d"
+    },
+    {
+      "@id": "file_a1ad3e28a0e1d2b1",
+      "@type": "cr:FileObject",
+      "name": "tick-borne_infectious_disease.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "d8391f528300a6c215f6be3ed75382c457f2698c54e0cac9b345f7f724c2224f"
+    },
+    {
+      "@id": "file_0ddba5c40727258d",
+      "@type": "cr:FileObject",
+      "name": "tick-borne_infectious_disease.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "6d9e084de3c90935a914eff980466498de61f976448f754f877e4a0e31f949d9"
+    },
+    {
+      "@id": "file_f48753c640965063",
+      "@type": "cr:FileObject",
+      "name": "tick-borne_infectious_disease.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "b3be844ddd43d9ebf30ab0804c853dd2023e3786c19cc709755dd13b937051c3"
+    },
+    {
+      "@id": "file_6223b32d16f71977",
+      "@type": "cr:FileObject",
+      "name": "zoonotic_infectious_disease.json",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.json",
+      "encodingFormat": "application/json",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "62e10b514a5758da6e753c427132fe4bbb091f9b1409654242d37560db66d772"
+    },
+    {
+      "@id": "file_a24069c2298377f9",
+      "@type": "cr:FileObject",
+      "name": "zoonotic_infectious_disease.obo",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.obo",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "c5744d48fdb95248a312478748b72c194203dd56344e3c050cbf6626285289c8"
+    },
+    {
+      "@id": "file_1c2239880291d38e",
+      "@type": "cr:FileObject",
+      "name": "zoonotic_infectious_disease.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "0ecddee0e51faa1fe44b9ac606ae0d8853abde825a4c2e68b7ef4631de1aa407"
+    },
+    {
+      "@id": "file_d53afb5ad0cbdd9f",
+      "@type": "cr:FileObject",
+      "name": "term-changes-v2026-10-29.tsv",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/releases/download/v2026-10-29/term-changes-v2026-10-29.tsv",
+      "encodingFormat": "text/tab-separated-values",
+      "description": "Current release status. Most recent v2026-10-29 release in the crawled release listing; asset in its expanded asset listing",
+      "sha256": "e20553231e8f0fba2b49085d0cc3e8f0b394ac74f5b63ea1c2870dce705901ad"
+    },
+    {
+      "@id": "file_f5557b1f40245263",
+      "@type": "cr:FileObject",
+      "name": "doid.obo",
+      "contentUrl": "https://purl.obolibrary.org/obo/doid.obo",
+      "encodingFormat": "text/plain",
+      "description": "Current release status. Disease Ontology downloads page identifies OBO Foundry doid.owl and doid.obo as updated daily",
+      "sha256": "b208a1bc910ba681f32c1c602e2a2d8c7ae6029d2f311fc9669f3fae30f09bc6"
+    },
+    {
+      "@id": "file_e083324e27bd93aa",
+      "@type": "cr:FileObject",
+      "name": "doid.owl",
+      "contentUrl": "https://purl.obolibrary.org/obo/doid.owl",
+      "encodingFormat": "application/rdf+xml",
+      "description": "Current release status. Disease Ontology downloads page identifies OBO Foundry doid.owl and doid.obo as updated daily",
+      "sha256": "f766045282299e53dc369ebf5600436b11a9b6ed1dcd3af5cc9b7b5d6b452600"
+    },
+    {
+      "@id": "file_fb57198ee4268423",
+      "@type": "cr:FileObject",
+      "name": "doid-idranges.owl",
+      "contentUrl": "https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-idranges.owl",
+      "encodingFormat": "text/plain",
+      "description": "Unknown release status. main branch is not itself an authoritative latest-release label; no matching release version confirmed for this file",
+      "sha256": "e1a9f0c82a089cc71712bd303291fdca2ff74bae10bd51d55947964a5addd3a9"
     }
   ],
-  "isAccessibleForFree": true,
-  "isLiveDataset": true,
-  "keywords": [
-    "human disease",
-    "ontology",
-    "etiology",
-    "biomedical data integration",
-    "OWL",
-    "OBO",
-    "DO-KB"
-  ],
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "name": "Disease Ontology",
-  "publisher": {
-    "@type": "sc:Organization",
-    "name": "University of Maryland School of Medicine, Institute for Genome Sciences"
-  },
   "recordSet": [
     {
-      "@id": "recordset_doid_triples",
+      "@id": "records_file_d53afb5ad0cbdd9f",
       "@type": "cr:RecordSet",
-      "description": "Subject-predicate-object records exported from the doid.owl graph.",
+      "name": "term-changes-v2026-10-29",
       "field": [
         {
-          "@id": "field_recordset_doid_triples_subject",
           "@type": "cr:Field",
+          "name": "DOID",
           "dataType": "sc:Text",
-          "description": "RDF subject in the exported graph triple.",
-          "name": "subject",
           "source": {
-            "extract": {
-              "column": "subject"
-            },
             "fileObject": {
-              "@id": "file_doid_csv"
+              "@id": "file_d53afb5ad0cbdd9f"
+            },
+            "extract": {
+              "column": "DOID"
             }
           }
         },
         {
-          "@id": "field_recordset_doid_triples_predicate",
           "@type": "cr:Field",
+          "name": "label",
           "dataType": "sc:Text",
-          "description": "RDF predicate in the exported graph triple.",
-          "name": "predicate",
           "source": {
-            "extract": {
-              "column": "predicate"
-            },
             "fileObject": {
-              "@id": "file_doid_csv"
+              "@id": "file_d53afb5ad0cbdd9f"
+            },
+            "extract": {
+              "column": "label"
             }
           }
         },
         {
-          "@id": "field_recordset_doid_triples_object",
           "@type": "cr:Field",
+          "name": "change",
           "dataType": "sc:Text",
-          "description": "RDF object in the exported graph triple.",
-          "name": "object",
           "source": {
-            "extract": {
-              "column": "object"
-            },
             "fileObject": {
-              "@id": "file_doid_csv"
+              "@id": "file_d53afb5ad0cbdd9f"
+            },
+            "extract": {
+              "column": "change"
             }
           }
         }
-      ],
-      "name": "RDF triples from doid.csv"
-    },
-    {
-      "@id": "recordset_doid_merged_triples",
-      "@type": "cr:RecordSet",
-      "description": "Subject-predicate-object records exported from the doid-merged.owl graph.",
-      "field": [
-        {
-          "@id": "field_recordset_doid_merged_triples_subject",
-          "@type": "cr:Field",
-          "dataType": "sc:Text",
-          "description": "RDF subject in the exported graph triple.",
-          "name": "subject",
-          "source": {
-            "extract": {
-              "column": "subject"
-            },
-            "fileObject": {
-              "@id": "file_doid_merged_csv"
-            }
-          }
-        },
-        {
-          "@id": "field_recordset_doid_merged_triples_predicate",
-          "@type": "cr:Field",
-          "dataType": "sc:Text",
-          "description": "RDF predicate in the exported graph triple.",
-          "name": "predicate",
-          "source": {
-            "extract": {
-              "column": "predicate"
-            },
-            "fileObject": {
-              "@id": "file_doid_merged_csv"
-            }
-          }
-        },
-        {
-          "@id": "field_recordset_doid_merged_triples_object",
-          "@type": "cr:Field",
-          "dataType": "sc:Text",
-          "description": "RDF object in the exported graph triple.",
-          "name": "object",
-          "source": {
-            "extract": {
-              "column": "object"
-            },
-            "fileObject": {
-              "@id": "file_doid_merged_csv"
-            }
-          }
-        }
-      ],
-      "name": "RDF triples from doid-merged.csv"
+      ]
     }
   ],
-  "url": "https://disease-ontology.org/",
-  "version": "2026-05-30"
+  "dct:provenance": "Dataset title and homepage: https://disease-ontology.org/; description and CC0 1.0 Universal license: https://disease-ontology.org/about/; canonical HTTPS license URL and full citation: https://disease-ontology.org/resources/citing-do. Dataset-level publication date, release version, and any additional optional properties were omitted because the metadata-root pages did not establish them for this dataset. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/HumanDO.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-base.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-edit.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-merged.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-non-classified.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/ext.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/HumanDO.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-base.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-merged.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid-non-classified.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/releases/doid.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_AGR_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_CFDE_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_FlyBase_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_GXD_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_IEDB_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_MGI_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_RAD_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_cancer_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_childhood_cancer_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_infectious_disease_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/DO_rare_slim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/GOLD.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/NCIthesaurus.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/TopNodes_DOcancerslim.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-negative_bacterial_infectious_disease.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/gram-positive_bacterial_infectious_disease.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/sexually_transmitted_infectious_disease.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/tick-borne_infectious_disease.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.json: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.obo: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/subsets/zoonotic_infectious_disease.owl: release not confirmed current; schema and header inspection intentionally omitted. Current https://purl.obolibrary.org/obo/doid.obo: no executable field selectors or verified complete record schema established; no recordSet claimed. Current https://purl.obolibrary.org/obo/doid.owl: no executable field selectors or verified complete record schema established; no recordSet claimed. https://github.com/DiseaseOntology/HumanDiseaseOntology/raw/refs/heads/main/src/ontology/doid-idranges.owl: release not confirmed current; schema and header inspection intentionally omitted. https://github.com/DiseaseOntology/HumanDiseaseOntology/releases/download/v2026-10-29/term-changes-v2026-10-29.tsv: parser returned synthetic column_N names despite an explicit tab-delimited header; recordSet fields use exact observed DOID, label, and change tokens; first five data rows have three values. The download inventory contains 93 directly downloadable Disease Ontology data assets from the configured download roots and their followed pages. It excludes GitHub-generated source-code archives (labeled Source code), non-data publications/PDFs, GitHub blob preview URLs and catalog-v001.xml configuration files; these are not distinct direct dataset files in the inventory. GitHub release assets are rendered through lazy expanded_assets fragments; nine earlier 2026 fragments expose only source-code archives. Many older release fragment pages (2025 and earlier) were not exhaustively traversed, so historical release inventory is not complete. The linked figshare project rendered no qualifying direct data links, and its citation GraphQL request timed out; files reachable only through unrendered figshare/API flows may be absent. A combined multi-root crawl failed with a Chrome Inspected target navigated or closed error; separate GitHub, OBO Foundry, and figshare re-crawls were performed instead. The DO-KB search and SPARQL API do not expose finite linked static files within this crawl. Main-branch files have unknown release status rather than an inferred latest-release label; their headers and internal schemas were deliberately not parsed. The CC0 license is explicitly stated on the metadata-root About and Citing DO pages; conformsTo is the Croissant 1.1 specification constant, not an assertion extracted from the source site. No location-oriented columns occur in the current term-changes TSV recordSet, so no GeoCoordinates hierarchy was added."
 }

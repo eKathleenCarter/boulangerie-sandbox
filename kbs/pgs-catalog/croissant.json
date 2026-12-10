@@ -1,0 +1,3329 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "The Polygenic Score (PGS) Catalog",
+  "description": "An open database of polygenic scores and the relevant metadata required for accurate application and evaluation.",
+  "url": "https://www.pgscatalog.org/",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "license": "Not Found",
+  "conditionsOfAccess": "The PGS Catalog and all its contents are made available through the standard EMBL-EBI terms of use.",
+  "distribution": [
+    {
+      "@id": "file_d6f3092ba6b5d3f",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata.tar.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata.tar.gz",
+      "encodingFormat": [
+        "application/x-tar",
+        "application/gzip"
+      ],
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "a71937564e96a6b315698058302893cf42165b84ba384fa4f227a5ac203a981b"
+    },
+    {
+      "@id": "member_97ec2a5b83a3239",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_cohorts.csv",
+      "contentUrl": "pgs_all_metadata_cohorts.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "00ad10053f2e218f107024565416fc99e15acb51cd65cdcec2f47af01548587c"
+    },
+    {
+      "@id": "member_5ce8d91cf0857ab",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_efo_traits.csv",
+      "contentUrl": "pgs_all_metadata_efo_traits.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "7f147e07d23a6cd5af59e1bfa36961c2f3c1fd17d558ce4db51e7067ec597d29"
+    },
+    {
+      "@id": "member_db05c4d7346d81d",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_evaluation_sample_sets.csv",
+      "contentUrl": "pgs_all_metadata_evaluation_sample_sets.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "bcd5d7ff284fe5e4012e26f2831577b5939ab8cf2bf383d3e978a95065c0061f"
+    },
+    {
+      "@id": "member_b53543bbbbfabc7",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_performance_metrics.csv",
+      "contentUrl": "pgs_all_metadata_performance_metrics.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "069bb177a0719f62532dace4ebf9131e6cb0cf81dad80d17ac4b8f4acac70345"
+    },
+    {
+      "@id": "member_e866557dfed046b",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_publications.csv",
+      "contentUrl": "pgs_all_metadata_publications.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "c5c73ca63e078525a7416c6608e3449fa9b7e98262a12fa7f83f5d3804cac16b"
+    },
+    {
+      "@id": "member_3e0f3f4c784c6d8",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_score_development_samples.csv",
+      "contentUrl": "pgs_all_metadata_score_development_samples.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "939f94ca53671bd9087f4679335413473364c64eb4273216545a5a9c7275cddb"
+    },
+    {
+      "@id": "member_eecd34079ce45e8",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_scores.csv",
+      "contentUrl": "pgs_all_metadata_scores.csv",
+      "containedIn": {
+        "@id": "file_d6f3092ba6b5d3f"
+      },
+      "encodingFormat": "text/csv",
+      "sha256": "0b77ccfe2fb9df71592c3d2e9a0b8776021f62f85aa88a7f07b8572de9993568"
+    },
+    {
+      "@id": "file_0d84718859d4589",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata.xlsx",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata.xlsx",
+      "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "02ebdd101115daed0945e677fcd7de3bb0efef3901a3c22d03b0b8b4dfa307cb"
+    },
+    {
+      "@id": "file_145787ef40e6d63",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_cohorts.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_cohorts.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "00ad10053f2e218f107024565416fc99e15acb51cd65cdcec2f47af01548587c"
+    },
+    {
+      "@id": "file_61f1db642b4d8c8",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_efo_traits.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_efo_traits.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "7f147e07d23a6cd5af59e1bfa36961c2f3c1fd17d558ce4db51e7067ec597d29"
+    },
+    {
+      "@id": "file_dbc6aa1e35d4f62",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_evaluation_sample_sets.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_evaluation_sample_sets.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "bcd5d7ff284fe5e4012e26f2831577b5939ab8cf2bf383d3e978a95065c0061f"
+    },
+    {
+      "@id": "file_4b6db4bafc54651",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_performance_metrics.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_performance_metrics.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "069bb177a0719f62532dace4ebf9131e6cb0cf81dad80d17ac4b8f4acac70345"
+    },
+    {
+      "@id": "file_43a6acb6a5cad1a",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_publications.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_publications.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "c5c73ca63e078525a7416c6608e3449fa9b7e98262a12fa7f83f5d3804cac16b"
+    },
+    {
+      "@id": "file_6e970d951b70d3c",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_score_development_samples.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_score_development_samples.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "939f94ca53671bd9087f4679335413473364c64eb4273216545a5a9c7275cddb"
+    },
+    {
+      "@id": "file_db2f8f1b59ef5e4",
+      "@type": "cr:FileObject",
+      "name": "pgs_all_metadata_scores.csv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata_scores.csv",
+      "encodingFormat": "text/csv",
+      "description": "current release: Current bulk metadata files on the catalog Downloads page or top-level FTP metadata directory, distinct from previous_releases.",
+      "sha256": "0b77ccfe2fb9df71592c3d2e9a0b8776021f62f85aa88a7f07b8572de9993568"
+    },
+    {
+      "@id": "file_321bb4efc7a21c0",
+      "@type": "cr:FileObject",
+      "name": "pgs_scores_list.txt",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/pgs_scores_list.txt",
+      "encodingFormat": "text/plain",
+      "description": "unknown release: FTP root has a score list but does not explicitly identify its release version.",
+      "sha256": "1dd7473a5e3e8b838b9740d2d3aec37ac8955ab445706b45ae90c9d37e93ebcb"
+    },
+    {
+      "@id": "file_40c59c16bb3530c",
+      "@type": "cr:FileObject",
+      "name": "PGS000001_hmPOS_GRCh37.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/Harmonized/PGS000001_hmPOS_GRCh37.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "current release: Current scoring-file or harmonized-file directory; a separate archived_versions directory holds earlier editions.",
+      "sha256": "5a3069e1a1844df02f3d24e889f97dfad03ee0c40888fc5ecf5f44dc5c36ffc3"
+    },
+    {
+      "@id": "file_cd4e6cac83479f5",
+      "@type": "cr:FileObject",
+      "name": "PGS000001_hmPOS_GRCh38.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/Harmonized/PGS000001_hmPOS_GRCh38.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "current release: Current scoring-file or harmonized-file directory; a separate archived_versions directory holds earlier editions.",
+      "sha256": "27ce4c57928a9dc40ddb982c899012d66b88d2d3fcae8f84aecdc48279f5615e"
+    },
+    {
+      "@id": "file_279bf5fa5d54014",
+      "@type": "cr:FileObject",
+      "name": "PGS000001.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/PGS000001.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "current release: Current scoring-file or harmonized-file directory; a separate archived_versions directory holds earlier editions.",
+      "sha256": "ccccbb2af5579cc284bfea95a9e5845bf39426f8c71f701ddc2f4197016c6277"
+    },
+    {
+      "@id": "file_b22a1199acb1d13",
+      "@type": "cr:FileObject",
+      "name": "PGS000001_2021-12-14.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2021-12-14.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "historical release: Explicit archived_versions listing contains dated prior PGS000001 scoring files.",
+      "sha256": "5872fd8fed7423a886659a5668accd2c06f5bf0ae0bb1a59e2bc553cf12caf6d"
+    },
+    {
+      "@id": "file_75c23bbeb67d7e2",
+      "@type": "cr:FileObject",
+      "name": "PGS000001_2023-12-19.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2023-12-19.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "historical release: Explicit archived_versions listing contains dated prior PGS000001 scoring files.",
+      "sha256": "3c918c56723d928816588a53e1988e32606d5b1ecd84ac4324405b34ec98088a"
+    },
+    {
+      "@id": "file_39d59e1496ce00c",
+      "@type": "cr:FileObject",
+      "name": "PGS000001_2026-02-26.txt.gz",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2026-02-26.txt.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "historical release: Explicit archived_versions listing contains dated prior PGS000001 scoring files.",
+      "sha256": "49df2184c7a362ce7fc8fd50e063469d1c480dba22d4f86affe1614932bf3ff3"
+    }
+  ],
+  "recordSet": [
+    {
+      "@id": "rs_295ed9f1f36ec4a",
+      "@type": "cr:RecordSet",
+      "name": "rs_295ed9f1f36ec4a",
+      "field": [
+        {
+          "@id": "rs_295ed9f1f36ec4a_field_0",
+          "@type": "cr:Field",
+          "name": "Cohort ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_97ec2a5b83a3239"
+            },
+            "extract": {
+              "column": "Cohort ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_295ed9f1f36ec4a_field_1",
+          "@type": "cr:Field",
+          "name": "Cohort Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_97ec2a5b83a3239"
+            },
+            "extract": {
+              "column": "Cohort Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_295ed9f1f36ec4a_field_2",
+          "@type": "cr:Field",
+          "name": "Previous/other/additional names",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_97ec2a5b83a3239"
+            },
+            "extract": {
+              "column": "Previous/other/additional names"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_6ece9364b641e77",
+      "@type": "cr:RecordSet",
+      "name": "rs_6ece9364b641e77",
+      "field": [
+        {
+          "@id": "rs_6ece9364b641e77_field_0",
+          "@type": "cr:Field",
+          "name": "Ontology Trait ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_5ce8d91cf0857ab"
+            },
+            "extract": {
+              "column": "Ontology Trait ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_6ece9364b641e77_field_1",
+          "@type": "cr:Field",
+          "name": "Ontology Trait Label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_5ce8d91cf0857ab"
+            },
+            "extract": {
+              "column": "Ontology Trait Label"
+            }
+          }
+        },
+        {
+          "@id": "rs_6ece9364b641e77_field_2",
+          "@type": "cr:Field",
+          "name": "Ontology Trait Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_5ce8d91cf0857ab"
+            },
+            "extract": {
+              "column": "Ontology Trait Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_6ece9364b641e77_field_3",
+          "@type": "cr:Field",
+          "name": "Ontology URL",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_5ce8d91cf0857ab"
+            },
+            "extract": {
+              "column": "Ontology URL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_01cf369fdd9d0df",
+      "@type": "cr:RecordSet",
+      "name": "rs_01cf369fdd9d0df",
+      "field": [
+        {
+          "@id": "rs_01cf369fdd9d0df_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Sample Set (PSS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "PGS Sample Set (PSS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_1",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_2",
+          "@type": "cr:Field",
+          "name": "Number of Individuals",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Number of Individuals"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_3",
+          "@type": "cr:Field",
+          "name": "Number of Cases",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Number of Cases"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_4",
+          "@type": "cr:Field",
+          "name": "Number of Controls",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Number of Controls"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_5",
+          "@type": "cr:Field",
+          "name": "Percent of Participants Who are Male",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Percent of Participants Who are Male"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_6",
+          "@type": "cr:Field",
+          "name": "Sample Age",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Sample Age"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_7",
+          "@type": "cr:Field",
+          "name": "Broad Ancestry Category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Broad Ancestry Category"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_8",
+          "@type": "cr:Field",
+          "name": "Ancestry (e.g. French, Chinese)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Ancestry (e.g. French, Chinese)"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_9",
+          "@type": "cr:Field",
+          "name": "Country of Recruitment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Country of Recruitment"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_10",
+          "@type": "cr:Field",
+          "name": "Additional Ancestry Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Additional Ancestry Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_11",
+          "@type": "cr:Field",
+          "name": "Phenotype Definitions and Methods",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Phenotype Definitions and Methods"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_12",
+          "@type": "cr:Field",
+          "name": "Followup Time",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Followup Time"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_13",
+          "@type": "cr:Field",
+          "name": "GWAS Catalog Study ID (GCST...)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "GWAS Catalog Study ID (GCST...)"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_14",
+          "@type": "cr:Field",
+          "name": "Source PubMed ID (PMID)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Source PubMed ID (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_15",
+          "@type": "cr:Field",
+          "name": "Source DOI",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Source DOI"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_16",
+          "@type": "cr:Field",
+          "name": "Cohort(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Cohort(s)"
+            }
+          }
+        },
+        {
+          "@id": "rs_01cf369fdd9d0df_field_17",
+          "@type": "cr:Field",
+          "name": "Additional Sample/Cohort Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_db05c4d7346d81d"
+            },
+            "extract": {
+              "column": "Additional Sample/Cohort Information"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_2acaf7fb271b8f4",
+      "@type": "cr:RecordSet",
+      "name": "rs_2acaf7fb271b8f4",
+      "field": [
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Performance Metric (PPM) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "PGS Performance Metric (PPM) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_1",
+          "@type": "cr:Field",
+          "name": "Evaluated Score",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Evaluated Score"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_2",
+          "@type": "cr:Field",
+          "name": "PGS Sample Set (PSS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "PGS Sample Set (PSS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_3",
+          "@type": "cr:Field",
+          "name": "PGS Publication (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "PGS Publication (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_4",
+          "@type": "cr:Field",
+          "name": "Reported Trait",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Reported Trait"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_5",
+          "@type": "cr:Field",
+          "name": "Covariates Included in the Model",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Covariates Included in the Model"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_6",
+          "@type": "cr:Field",
+          "name": "PGS Performance: Other Relevant Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "PGS Performance: Other Relevant Information"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_7",
+          "@type": "cr:Field",
+          "name": "Publication (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Publication (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_8",
+          "@type": "cr:Field",
+          "name": "Publication (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Publication (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_9",
+          "@type": "cr:Field",
+          "name": "Hazard Ratio (HR)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Hazard Ratio (HR)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_10",
+          "@type": "cr:Field",
+          "name": "Odds Ratio (OR)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Odds Ratio (OR)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_11",
+          "@type": "cr:Field",
+          "name": "Beta",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Beta"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_12",
+          "@type": "cr:Field",
+          "name": "Area Under the Receiver-Operating Characteristic Curve (AUROC)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Area Under the Receiver-Operating Characteristic Curve (AUROC)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_13",
+          "@type": "cr:Field",
+          "name": "Concordance Statistic (C-index)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Concordance Statistic (C-index)"
+            }
+          }
+        },
+        {
+          "@id": "rs_2acaf7fb271b8f4_field_14",
+          "@type": "cr:Field",
+          "name": "Other Metric(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_b53543bbbbfabc7"
+            },
+            "extract": {
+              "column": "Other Metric(s)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_4e1b3e04560b1a0",
+      "@type": "cr:RecordSet",
+      "name": "rs_4e1b3e04560b1a0",
+      "field": [
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Publication/Study (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "PGS Publication/Study (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_1",
+          "@type": "cr:Field",
+          "name": "First Author",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "First Author"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_2",
+          "@type": "cr:Field",
+          "name": "Title",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "Title"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_3",
+          "@type": "cr:Field",
+          "name": "Journal Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "Journal Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_4",
+          "@type": "cr:Field",
+          "name": "Publication Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "Publication Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_5",
+          "@type": "cr:Field",
+          "name": "Release Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "Release Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_6",
+          "@type": "cr:Field",
+          "name": "Authors",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "Authors"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_7",
+          "@type": "cr:Field",
+          "name": "digital object identifier (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "digital object identifier (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_4e1b3e04560b1a0_field_8",
+          "@type": "cr:Field",
+          "name": "PubMed ID (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_e866557dfed046b"
+            },
+            "extract": {
+              "column": "PubMed ID (PMID)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_1aecc35fd3fa28d",
+      "@type": "cr:RecordSet",
+      "name": "rs_1aecc35fd3fa28d",
+      "field": [
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_0",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_1",
+          "@type": "cr:Field",
+          "name": "Stage of PGS Development",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Stage of PGS Development"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_2",
+          "@type": "cr:Field",
+          "name": "Number of Individuals",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Number of Individuals"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_3",
+          "@type": "cr:Field",
+          "name": "Number of Cases",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Number of Cases"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_4",
+          "@type": "cr:Field",
+          "name": "Number of Controls",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Number of Controls"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_5",
+          "@type": "cr:Field",
+          "name": "Percent of Participants Who are Male",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Percent of Participants Who are Male"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_6",
+          "@type": "cr:Field",
+          "name": "Sample Age",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Sample Age"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_7",
+          "@type": "cr:Field",
+          "name": "Broad Ancestry Category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Broad Ancestry Category"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_8",
+          "@type": "cr:Field",
+          "name": "Ancestry (e.g. French, Chinese)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Ancestry (e.g. French, Chinese)"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_9",
+          "@type": "cr:Field",
+          "name": "Country of Recruitment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Country of Recruitment"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_10",
+          "@type": "cr:Field",
+          "name": "Additional Ancestry Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Additional Ancestry Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_11",
+          "@type": "cr:Field",
+          "name": "Phenotype Definitions and Methods",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Phenotype Definitions and Methods"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_12",
+          "@type": "cr:Field",
+          "name": "Followup Time",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Followup Time"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_13",
+          "@type": "cr:Field",
+          "name": "GWAS Catalog Study ID (GCST...)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "GWAS Catalog Study ID (GCST...)"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_14",
+          "@type": "cr:Field",
+          "name": "Source PubMed ID (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Source PubMed ID (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_15",
+          "@type": "cr:Field",
+          "name": "Source DOI",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Source DOI"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_16",
+          "@type": "cr:Field",
+          "name": "Cohort(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Cohort(s)"
+            }
+          }
+        },
+        {
+          "@id": "rs_1aecc35fd3fa28d_field_17",
+          "@type": "cr:Field",
+          "name": "Additional Sample/Cohort Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_3e0f3f4c784c6d8"
+            },
+            "extract": {
+              "column": "Additional Sample/Cohort Information"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_cae89533705fa45",
+      "@type": "cr:RecordSet",
+      "name": "rs_cae89533705fa45",
+      "field": [
+        {
+          "@id": "rs_cae89533705fa45_field_0",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_1",
+          "@type": "cr:Field",
+          "name": "PGS Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "PGS Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_2",
+          "@type": "cr:Field",
+          "name": "Reported Trait",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Reported Trait"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_3",
+          "@type": "cr:Field",
+          "name": "Mapped Trait(s) (EFO label)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Mapped Trait(s) (EFO label)"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_4",
+          "@type": "cr:Field",
+          "name": "Mapped Trait(s) (EFO ID)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Mapped Trait(s) (EFO ID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_5",
+          "@type": "cr:Field",
+          "name": "PGS Development Method",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "PGS Development Method"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_6",
+          "@type": "cr:Field",
+          "name": "PGS Development Details/Relevant Parameters",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "PGS Development Details/Relevant Parameters"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_7",
+          "@type": "cr:Field",
+          "name": "Original Genome Build",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Original Genome Build"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_8",
+          "@type": "cr:Field",
+          "name": "Number of Variants",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Number of Variants"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_9",
+          "@type": "cr:Field",
+          "name": "Number of Interaction Terms",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Number of Interaction Terms"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_10",
+          "@type": "cr:Field",
+          "name": "Type of Variant Weight",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Type of Variant Weight"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_11",
+          "@type": "cr:Field",
+          "name": "PGS Publication (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "PGS Publication (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_12",
+          "@type": "cr:Field",
+          "name": "Publication (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Publication (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_13",
+          "@type": "cr:Field",
+          "name": "Publication (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Publication (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_14",
+          "@type": "cr:Field",
+          "name": "Score and results match the original publication",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Score and results match the original publication"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_15",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - Source of Variant Associations (GWAS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - Source of Variant Associations (GWAS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_16",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - Score Development/Training",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - Score Development/Training"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_17",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - PGS Evaluation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - PGS Evaluation"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_18",
+          "@type": "cr:Field",
+          "name": "FTP link",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "FTP link"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_19",
+          "@type": "cr:Field",
+          "name": "Release Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "Release Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_cae89533705fa45_field_20",
+          "@type": "cr:Field",
+          "name": "License/Terms of Use",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "member_eecd34079ce45e8"
+            },
+            "extract": {
+              "column": "License/Terms of Use"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_2b2c2b027dcd473",
+      "@type": "cr:RecordSet",
+      "name": "rs_2b2c2b027dcd473",
+      "field": [
+        {
+          "@id": "rs_2b2c2b027dcd473_field_0",
+          "@type": "cr:Field",
+          "name": "Cohort ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_145787ef40e6d63"
+            },
+            "extract": {
+              "column": "Cohort ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_2b2c2b027dcd473_field_1",
+          "@type": "cr:Field",
+          "name": "Cohort Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_145787ef40e6d63"
+            },
+            "extract": {
+              "column": "Cohort Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_2b2c2b027dcd473_field_2",
+          "@type": "cr:Field",
+          "name": "Previous/other/additional names",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_145787ef40e6d63"
+            },
+            "extract": {
+              "column": "Previous/other/additional names"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_ccec47d4442d94b",
+      "@type": "cr:RecordSet",
+      "name": "rs_ccec47d4442d94b",
+      "field": [
+        {
+          "@id": "rs_ccec47d4442d94b_field_0",
+          "@type": "cr:Field",
+          "name": "Ontology Trait ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_61f1db642b4d8c8"
+            },
+            "extract": {
+              "column": "Ontology Trait ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_ccec47d4442d94b_field_1",
+          "@type": "cr:Field",
+          "name": "Ontology Trait Label",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_61f1db642b4d8c8"
+            },
+            "extract": {
+              "column": "Ontology Trait Label"
+            }
+          }
+        },
+        {
+          "@id": "rs_ccec47d4442d94b_field_2",
+          "@type": "cr:Field",
+          "name": "Ontology Trait Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_61f1db642b4d8c8"
+            },
+            "extract": {
+              "column": "Ontology Trait Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_ccec47d4442d94b_field_3",
+          "@type": "cr:Field",
+          "name": "Ontology URL",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_61f1db642b4d8c8"
+            },
+            "extract": {
+              "column": "Ontology URL"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_e704114d6b120b0",
+      "@type": "cr:RecordSet",
+      "name": "rs_e704114d6b120b0",
+      "field": [
+        {
+          "@id": "rs_e704114d6b120b0_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Sample Set (PSS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "PGS Sample Set (PSS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_1",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_2",
+          "@type": "cr:Field",
+          "name": "Number of Individuals",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Number of Individuals"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_3",
+          "@type": "cr:Field",
+          "name": "Number of Cases",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Number of Cases"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_4",
+          "@type": "cr:Field",
+          "name": "Number of Controls",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Number of Controls"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_5",
+          "@type": "cr:Field",
+          "name": "Percent of Participants Who are Male",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Percent of Participants Who are Male"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_6",
+          "@type": "cr:Field",
+          "name": "Sample Age",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Sample Age"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_7",
+          "@type": "cr:Field",
+          "name": "Broad Ancestry Category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Broad Ancestry Category"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_8",
+          "@type": "cr:Field",
+          "name": "Ancestry (e.g. French, Chinese)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Ancestry (e.g. French, Chinese)"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_9",
+          "@type": "cr:Field",
+          "name": "Country of Recruitment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Country of Recruitment"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_10",
+          "@type": "cr:Field",
+          "name": "Additional Ancestry Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Additional Ancestry Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_11",
+          "@type": "cr:Field",
+          "name": "Phenotype Definitions and Methods",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Phenotype Definitions and Methods"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_12",
+          "@type": "cr:Field",
+          "name": "Followup Time",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Followup Time"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_13",
+          "@type": "cr:Field",
+          "name": "GWAS Catalog Study ID (GCST...)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "GWAS Catalog Study ID (GCST...)"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_14",
+          "@type": "cr:Field",
+          "name": "Source PubMed ID (PMID)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Source PubMed ID (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_15",
+          "@type": "cr:Field",
+          "name": "Source DOI",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Source DOI"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_16",
+          "@type": "cr:Field",
+          "name": "Cohort(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Cohort(s)"
+            }
+          }
+        },
+        {
+          "@id": "rs_e704114d6b120b0_field_17",
+          "@type": "cr:Field",
+          "name": "Additional Sample/Cohort Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_dbc6aa1e35d4f62"
+            },
+            "extract": {
+              "column": "Additional Sample/Cohort Information"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_b273e0383174147",
+      "@type": "cr:RecordSet",
+      "name": "rs_b273e0383174147",
+      "field": [
+        {
+          "@id": "rs_b273e0383174147_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Performance Metric (PPM) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "PGS Performance Metric (PPM) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_1",
+          "@type": "cr:Field",
+          "name": "Evaluated Score",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Evaluated Score"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_2",
+          "@type": "cr:Field",
+          "name": "PGS Sample Set (PSS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "PGS Sample Set (PSS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_3",
+          "@type": "cr:Field",
+          "name": "PGS Publication (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "PGS Publication (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_4",
+          "@type": "cr:Field",
+          "name": "Reported Trait",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Reported Trait"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_5",
+          "@type": "cr:Field",
+          "name": "Covariates Included in the Model",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Covariates Included in the Model"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_6",
+          "@type": "cr:Field",
+          "name": "PGS Performance: Other Relevant Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "PGS Performance: Other Relevant Information"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_7",
+          "@type": "cr:Field",
+          "name": "Publication (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Publication (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_8",
+          "@type": "cr:Field",
+          "name": "Publication (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Publication (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_9",
+          "@type": "cr:Field",
+          "name": "Hazard Ratio (HR)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Hazard Ratio (HR)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_10",
+          "@type": "cr:Field",
+          "name": "Odds Ratio (OR)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Odds Ratio (OR)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_11",
+          "@type": "cr:Field",
+          "name": "Beta",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Beta"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_12",
+          "@type": "cr:Field",
+          "name": "Area Under the Receiver-Operating Characteristic Curve (AUROC)",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Area Under the Receiver-Operating Characteristic Curve (AUROC)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_13",
+          "@type": "cr:Field",
+          "name": "Concordance Statistic (C-index)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Concordance Statistic (C-index)"
+            }
+          }
+        },
+        {
+          "@id": "rs_b273e0383174147_field_14",
+          "@type": "cr:Field",
+          "name": "Other Metric(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_4b6db4bafc54651"
+            },
+            "extract": {
+              "column": "Other Metric(s)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_362798e73fa2579",
+      "@type": "cr:RecordSet",
+      "name": "rs_362798e73fa2579",
+      "field": [
+        {
+          "@id": "rs_362798e73fa2579_field_0",
+          "@type": "cr:Field",
+          "name": "PGS Publication/Study (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "PGS Publication/Study (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_1",
+          "@type": "cr:Field",
+          "name": "First Author",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "First Author"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_2",
+          "@type": "cr:Field",
+          "name": "Title",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "Title"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_3",
+          "@type": "cr:Field",
+          "name": "Journal Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "Journal Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_4",
+          "@type": "cr:Field",
+          "name": "Publication Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "Publication Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_5",
+          "@type": "cr:Field",
+          "name": "Release Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "Release Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_6",
+          "@type": "cr:Field",
+          "name": "Authors",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "Authors"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_7",
+          "@type": "cr:Field",
+          "name": "digital object identifier (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "digital object identifier (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_362798e73fa2579_field_8",
+          "@type": "cr:Field",
+          "name": "PubMed ID (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_43a6acb6a5cad1a"
+            },
+            "extract": {
+              "column": "PubMed ID (PMID)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_21496092b4d4025",
+      "@type": "cr:RecordSet",
+      "name": "rs_21496092b4d4025",
+      "field": [
+        {
+          "@id": "rs_21496092b4d4025_field_0",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_1",
+          "@type": "cr:Field",
+          "name": "Stage of PGS Development",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Stage of PGS Development"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_2",
+          "@type": "cr:Field",
+          "name": "Number of Individuals",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Number of Individuals"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_3",
+          "@type": "cr:Field",
+          "name": "Number of Cases",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Number of Cases"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_4",
+          "@type": "cr:Field",
+          "name": "Number of Controls",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Number of Controls"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_5",
+          "@type": "cr:Field",
+          "name": "Percent of Participants Who are Male",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Percent of Participants Who are Male"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_6",
+          "@type": "cr:Field",
+          "name": "Sample Age",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Sample Age"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_7",
+          "@type": "cr:Field",
+          "name": "Broad Ancestry Category",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Broad Ancestry Category"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_8",
+          "@type": "cr:Field",
+          "name": "Ancestry (e.g. French, Chinese)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Ancestry (e.g. French, Chinese)"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_9",
+          "@type": "cr:Field",
+          "name": "Country of Recruitment",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Country of Recruitment"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_10",
+          "@type": "cr:Field",
+          "name": "Additional Ancestry Description",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Additional Ancestry Description"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_11",
+          "@type": "cr:Field",
+          "name": "Phenotype Definitions and Methods",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Phenotype Definitions and Methods"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_12",
+          "@type": "cr:Field",
+          "name": "Followup Time",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Followup Time"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_13",
+          "@type": "cr:Field",
+          "name": "GWAS Catalog Study ID (GCST...)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "GWAS Catalog Study ID (GCST...)"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_14",
+          "@type": "cr:Field",
+          "name": "Source PubMed ID (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Source PubMed ID (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_15",
+          "@type": "cr:Field",
+          "name": "Source DOI",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Source DOI"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_16",
+          "@type": "cr:Field",
+          "name": "Cohort(s)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Cohort(s)"
+            }
+          }
+        },
+        {
+          "@id": "rs_21496092b4d4025_field_17",
+          "@type": "cr:Field",
+          "name": "Additional Sample/Cohort Information",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6e970d951b70d3c"
+            },
+            "extract": {
+              "column": "Additional Sample/Cohort Information"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_81f3b453a5f7eed",
+      "@type": "cr:RecordSet",
+      "name": "rs_81f3b453a5f7eed",
+      "field": [
+        {
+          "@id": "rs_81f3b453a5f7eed_field_0",
+          "@type": "cr:Field",
+          "name": "Polygenic Score (PGS) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Polygenic Score (PGS) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_1",
+          "@type": "cr:Field",
+          "name": "PGS Name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "PGS Name"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_2",
+          "@type": "cr:Field",
+          "name": "Reported Trait",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Reported Trait"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_3",
+          "@type": "cr:Field",
+          "name": "Mapped Trait(s) (EFO label)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Mapped Trait(s) (EFO label)"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_4",
+          "@type": "cr:Field",
+          "name": "Mapped Trait(s) (EFO ID)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Mapped Trait(s) (EFO ID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_5",
+          "@type": "cr:Field",
+          "name": "PGS Development Method",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "PGS Development Method"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_6",
+          "@type": "cr:Field",
+          "name": "PGS Development Details/Relevant Parameters",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "PGS Development Details/Relevant Parameters"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_7",
+          "@type": "cr:Field",
+          "name": "Original Genome Build",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Original Genome Build"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_8",
+          "@type": "cr:Field",
+          "name": "Number of Variants",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Number of Variants"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_9",
+          "@type": "cr:Field",
+          "name": "Number of Interaction Terms",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Number of Interaction Terms"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_10",
+          "@type": "cr:Field",
+          "name": "Type of Variant Weight",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Type of Variant Weight"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_11",
+          "@type": "cr:Field",
+          "name": "PGS Publication (PGP) ID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "PGS Publication (PGP) ID"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_12",
+          "@type": "cr:Field",
+          "name": "Publication (PMID)",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Publication (PMID)"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_13",
+          "@type": "cr:Field",
+          "name": "Publication (doi)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Publication (doi)"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_14",
+          "@type": "cr:Field",
+          "name": "Score and results match the original publication",
+          "dataType": "sc:Boolean",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Score and results match the original publication"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_15",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - Source of Variant Associations (GWAS)",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - Source of Variant Associations (GWAS)"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_16",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - Score Development/Training",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - Score Development/Training"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_17",
+          "@type": "cr:Field",
+          "name": "Ancestry Distribution (%) - PGS Evaluation",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Ancestry Distribution (%) - PGS Evaluation"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_18",
+          "@type": "cr:Field",
+          "name": "FTP link",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "FTP link"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_19",
+          "@type": "cr:Field",
+          "name": "Release Date",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "Release Date"
+            }
+          }
+        },
+        {
+          "@id": "rs_81f3b453a5f7eed_field_20",
+          "@type": "cr:Field",
+          "name": "License/Terms of Use",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_db2f8f1b59ef5e4"
+            },
+            "extract": {
+              "column": "License/Terms of Use"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_bf41ad957703787",
+      "@type": "cr:RecordSet",
+      "name": "rs_bf41ad957703787",
+      "field": [
+        {
+          "@id": "rs_bf41ad957703787_field_0",
+          "@type": "cr:Field",
+          "name": "rsID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "rsID"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_1",
+          "@type": "cr:Field",
+          "name": "chr_name",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "chr_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_2",
+          "@type": "cr:Field",
+          "name": "effect_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "effect_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_3",
+          "@type": "cr:Field",
+          "name": "other_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "other_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_4",
+          "@type": "cr:Field",
+          "name": "effect_weight",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "effect_weight"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_5",
+          "@type": "cr:Field",
+          "name": "locus_name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "locus_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_6",
+          "@type": "cr:Field",
+          "name": "OR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "OR"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_7",
+          "@type": "cr:Field",
+          "name": "hm_source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "hm_source"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_8",
+          "@type": "cr:Field",
+          "name": "hm_rsID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "hm_rsID"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_9",
+          "@type": "cr:Field",
+          "name": "hm_chr",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "hm_chr"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_10",
+          "@type": "cr:Field",
+          "name": "hm_pos",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "hm_pos"
+            }
+          }
+        },
+        {
+          "@id": "rs_bf41ad957703787_field_11",
+          "@type": "cr:Field",
+          "name": "hm_inferOtherAllele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_40c59c16bb3530c"
+            },
+            "extract": {
+              "column": "hm_inferOtherAllele"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_7fbe1fe24518650",
+      "@type": "cr:RecordSet",
+      "name": "rs_7fbe1fe24518650",
+      "field": [
+        {
+          "@id": "rs_7fbe1fe24518650_field_0",
+          "@type": "cr:Field",
+          "name": "rsID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "rsID"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_1",
+          "@type": "cr:Field",
+          "name": "chr_name",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "chr_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_2",
+          "@type": "cr:Field",
+          "name": "effect_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "effect_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_3",
+          "@type": "cr:Field",
+          "name": "other_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "other_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_4",
+          "@type": "cr:Field",
+          "name": "effect_weight",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "effect_weight"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_5",
+          "@type": "cr:Field",
+          "name": "locus_name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "locus_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_6",
+          "@type": "cr:Field",
+          "name": "OR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "OR"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_7",
+          "@type": "cr:Field",
+          "name": "hm_source",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "hm_source"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_8",
+          "@type": "cr:Field",
+          "name": "hm_rsID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "hm_rsID"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_9",
+          "@type": "cr:Field",
+          "name": "hm_chr",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "hm_chr"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_10",
+          "@type": "cr:Field",
+          "name": "hm_pos",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "hm_pos"
+            }
+          }
+        },
+        {
+          "@id": "rs_7fbe1fe24518650_field_11",
+          "@type": "cr:Field",
+          "name": "hm_inferOtherAllele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_cd4e6cac83479f5"
+            },
+            "extract": {
+              "column": "hm_inferOtherAllele"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "rs_b579d8bb8b1c3c7",
+      "@type": "cr:RecordSet",
+      "name": "rs_b579d8bb8b1c3c7",
+      "field": [
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_0",
+          "@type": "cr:Field",
+          "name": "rsID",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "rsID"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_1",
+          "@type": "cr:Field",
+          "name": "chr_name",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "chr_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_2",
+          "@type": "cr:Field",
+          "name": "effect_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "effect_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_3",
+          "@type": "cr:Field",
+          "name": "other_allele",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "other_allele"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_4",
+          "@type": "cr:Field",
+          "name": "effect_weight",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "effect_weight"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_5",
+          "@type": "cr:Field",
+          "name": "locus_name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "locus_name"
+            }
+          }
+        },
+        {
+          "@id": "rs_b579d8bb8b1c3c7_field_6",
+          "@type": "cr:Field",
+          "name": "OR",
+          "dataType": "sc:Float",
+          "source": {
+            "fileObject": {
+              "@id": "file_279bf5fa5d54014"
+            },
+            "extract": {
+              "column": "OR"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dct:provenance": "Dataset name and description are verbatim from https://www.pgscatalog.org/; canonical homepage verified there. Access policy is quoted from https://www.pgscatalog.org/docs/faq and detailed at https://www.ebi.ac.uk/about/terms-of-use. No single dataset-wide canonical license and version were stated on the crawled homepage, about, FAQ, and EMBL-EBI terms: individual scores may have author-specific licenses, so license is Not Found rather than inferred. No reliable dataset-wide datePublished, version or concise complete citeAs value established; omitted. EMBL-EBI terms page crawl skipped https://www.ebi.ac.uk/about/our-impact owing to timeout; it is not used as metadata evidence.\nhttps://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/pgs_all_metadata.xlsx: current spreadsheet or other non-allowlisted format; distribution retained without speculative schema.\nhttps://ftp.ebi.ac.uk/pub/databases/spot/pgs/pgs_scores_list.txt: unknown release or unstable tmp URL; only file format inspected, no schema or recordSet inferred. FTP root has a score list but does not explicitly identify its release version.\nhttps://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2021-12-14.txt.gz: historical release or unstable tmp URL; only file format inspected, no schema or recordSet inferred. Explicit archived_versions listing contains dated prior PGS000001 scoring files.\nhttps://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2023-12-19.txt.gz: historical release or unstable tmp URL; only file format inspected, no schema or recordSet inferred. Explicit archived_versions listing contains dated prior PGS000001 scoring files.\nhttps://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/PGS000001/ScoringFiles/archived_versions/PGS000001_2026-02-26.txt.gz: historical release or unstable tmp URL; only file format inspected, no schema or recordSet inferred. Explicit archived_versions listing contains dated prior PGS000001 scoring files.\nBoth direct and tar-member efo_traits.csv have an explicit first-row CSV header. parse_headers returned column_1..column_4 (header-detection false negative); selectors and field names instead use the exact observed tokens Ontology Trait ID, Ontology Trait Label, Ontology Trait Description, Ontology URL. Sampled datatypes remain conservatively sc:Text.\nDiscovery limitation: https://www.pgscatalog.org/downloads/ links to https://ftp.ebi.ac.uk/pub/databases/spot/pgs/scores/ and the homepage reports 7,029 scores; only the explicitly linked PGS000001 scoring-file directory and its harmonized/archived_versions subdirectories were inventoried. The score directory tree and https://ftp.ebi.ac.uk/pub/databases/spot/pgs/metadata/previous_releases/ contain many additional branches not exhaustively crawled within configured depth=1 and feasible browser traversal; these absent URLs are not claimed as represented or failed downloads. Current bulk metadata distribution includes seven CSVs, one XLSX and one archive with seven inspected member CSVs; one FTP score list is unclassified and only file format was checked. All 16 URLs actually in download-links.json have terminal status and remote distribution. No verified >100 GB assets, no size-bound unknown-total transfers, no access failures. Counts and full downloaded-file hashes are in schema_evidence.json. Archive member URLs are validated relative member paths, not standalone remote links. One country-oriented column in each sample set file lacks state/city or latitude/longitude to form a coherent GeoCoordinates hierarchy; flat fields remain."
+}

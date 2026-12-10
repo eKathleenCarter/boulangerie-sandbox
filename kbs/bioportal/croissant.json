@@ -1,0 +1,69 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "BioPortal",
+  "description": "the world's most comprehensive repository of biomedical ontologies",
+  "url": "https://bioportal.bioontology.org/",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "license": "Not Found",
+  "citeAs": "Jennifer Vendetti, Nomi L Harris, Michael V Dorf, Alex Skrenchuk, J Harry Caufield, Rafael S Goncalves, John B Graybeal, Harshad Hegde, Timothy Redmond, Christopher J Mungall, Mark A Musen. BioPortal: an open community resource for sharing, searching, and utilizing biomedical ontologies. Nucleic Acids Research, Volume 53, Issue W1, 7 July 2025, Pages W84-W94, https://academic.oup.com/nar/article/53/W1/W84/8129374.",
+  "conditionsOfAccess": "The ontologies, terminologies, metadata, templates, and other resources provided by Our Sites may be downloaded in whole or in part and used, provided that the end user follows the applicable licensing terms, including appropriately crediting the original provider of the resources and obtaining the appropriate licenses required by the developers of the accessed materials.",
+  "dct:provenance": "Dataset description and canonical homepage: https://bioportal.bioontology.org/ (followed from https://www.bioontology.org/about-us/). Citation: https://www.bioontology.org/about-us/. Terms: https://www.bioontology.org/terms.html. No single dataset-wide license/version is established by these pages: ontology contributors set their own applicable licensing terms; hence license is Not Found rather than a software license or a license borrowed from an individual ontology. No verified dataset-wide publication date, version, or schema is supplied by the metadata pages; those optional fields are omitted. The separately configured download root https://data.bioontology.org/ontologies rendered an API JSON response with status 401 requiring an API key in a query parameter or Authorization header, obtainable by signing into https://bioportal.bioontology.org/account; no downloadable links were rendered at depth 1. File discovery is therefore blocked by access controls, not evidence that BioPortal has no downloadable ontology files. No files, current-release designations, file formats, schemas, distribution entries, or record sets can be verified from the configured download roots. Metadata-site links are not substituted for the download root.",
+  "distribution": [],
+  "recordSet": []
+}

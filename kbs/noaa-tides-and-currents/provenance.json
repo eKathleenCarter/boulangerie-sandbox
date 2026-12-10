@@ -1,0 +1,56 @@
+[
+  {
+    "path": "conditionsOfAccess",
+    "value": "This information shall not be modified in content and then presented as official government material.",
+    "url": "https://tidesandcurrents.noaa.gov/disclaimers.html",
+    "confidence": 1.0,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "conformsTo",
+    "value": "http://mlcommons.org/croissant/1.1",
+    "url": "http://mlcommons.org/croissant/1.1",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "description",
+    "value": "Tides & Currents About Us Page. CO-OPS provides the national infrastructure, science, and technical expertise to monitor, assess, and distribute tide, current, water level, and other coastal oceanographic products and services that support NOAA's mission of environmental stewardship and environmental assessment and prediction. CO-OPS provides operationally sound observations and monitoring capabilities coupled with operational Nowcast Forecast modeling.",
+    "url": "https://tidesandcurrents.noaa.gov/about_us.html",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "license",
+    "value": "https://tidesandcurrents.noaa.gov/disclaimers.html",
+    "url": "https://tidesandcurrents.noaa.gov/disclaimers.html",
+    "confidence": 1.0,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "name",
+    "value": "NOAA Tides and Currents",
+    "url": "https://tidesandcurrents.noaa.gov/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "url",
+    "value": "https://tidesandcurrents.noaa.gov/",
+    "url": "https://tidesandcurrents.noaa.gov/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  }
+]

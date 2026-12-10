@@ -29,6 +29,7 @@ def _env() -> Environment:
     env.globals.update(
         repo=config.REPO,
         preview=config.PREVIEW,
+        preview_note=config.PREVIEW_NOTE,
         status_labels=report.STATUS_LABELS,
         severity_words=report.SEVERITY_WORDS,
     )

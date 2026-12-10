@@ -3,7 +3,7 @@ name: Check and publish
 
 on:
   push:
-    branches: [main]
+    branches: [main, dec8-database]
   schedule:
     - cron: "0 6 * * 1"  # Mondays: re-check source pages and download links
   workflow_dispatch:
@@ -47,11 +47,14 @@ jobs:
           key: results-${{ github.run_id }}
 
       - name: Update check issues
+        if: github.event.repository.has_issues
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run boulangerie sync-issues
 
       - name: Build site
+        env:
+          BOULANGERIE_PREVIEW_NOTE: "Built from the pipeline database of 2026-12-08 (robo_croissant.db), for reviewing pipeline drift. The forms are off on this copy."
         run: uv run boulangerie build-site --out _site
 
       - uses: actions/upload-pages-artifact@v3

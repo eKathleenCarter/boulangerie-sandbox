@@ -1,18 +1,18 @@
 [
   {
     "path": "citeAs",
-    "value": "Hamilton, et al. (2011) The PhenX Toolkit: Get the Most From Your Measures. American Journal of Epidemiology, 174(3), 253-60.",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/21749974/",
-    "confidence": 0.99,
+    "value": "Hamilton, et al. (2011) The PhenX Toolkit: Get the Most From Your Measures. American Journal of Epidemiology, 174(3), 253-60. doi: 10.1093/aje/kwr193.",
+    "url": "https://www.phenxtoolkit.org/help/citation",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
   },
   {
     "path": "conditionsOfAccess",
-    "value": "The PhenX Toolkit database and supporting documentation is released free of charge under the Creative Commons attribution license, the full terms of which can be found at http://creativecommons.org/licenses/by/4.0/legalcode.",
-    "url": "https://www.phenxtoolkit.org/resources/download",
-    "confidence": 1.0,
+    "value": "Most of the measurement protocols in the PhenX Toolkit are freely available. However, a small percentage of protocols selected by the PhenX WGs have limited availability. If it is a protocol with limited availability, the user will be directed to the source of the protocol.",
+    "url": "https://www.phenxtoolkit.org/help/faq",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
@@ -24,130 +24,31 @@
     "confidence": 1.0,
     "source": "pipeline",
     "reviewed": false,
-    "auto_reviewed": true
+    "auto_reviewed": false
   },
   {
-    "path": "datePublished",
-    "value": "2026-06-18",
-    "url": "https://www.phenxtoolkit.org/about/releases/157",
-    "confidence": 1.0,
+    "path": "dateModified",
+    "value": "2026-11-20",
+    "url": "https://www.phenxtoolkit.org/about/releases",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
   },
   {
     "path": "description",
-    "value": "The PhenX (consensus measures for Phenotypes and eXposures) Toolkit is a web-based catalog of recommended measurement protocols of phenotypes and exposures suitable for inclusion in genomic, clinical, and translational research studies with human participants.",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 1.0,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "isAccessibleForFree",
-    "value": "true",
-    "url": "https://www.phenxtoolkit.org/resources/download",
-    "confidence": 0.97,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[0]",
-    "value": "PhenX",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[1]",
-    "value": "PhenX Toolkit",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[2]",
-    "value": "GWA",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[3]",
-    "value": "GWA Study",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[4]",
-    "value": "GWA Study Measures",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[5]",
-    "value": "genomics",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[6]",
-    "value": "genome-wide association studies",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[7]",
-    "value": "RTI International",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[8]",
-    "value": "NHGRI",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
-    "source": "pipeline",
-    "reviewed": false,
-    "auto_reviewed": false
-  },
-  {
-    "path": "keywords[9]",
-    "value": "RTI - Research Computing Division",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 0.99,
+    "value": "The PhenX (consensus measures for Phenotypes and eXposures) Toolkit is a knowledgebase of measurement protocols (e.g., questionnaires, bioassays, physical measurements) for use in genomic, clinical, translational, and epidemiological studies with human participants.",
+    "url": "https://www.phenxtoolkit.org/about/overview",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
   },
   {
     "path": "license",
-    "value": "https://creativecommons.org/licenses/by/4.0/",
-    "url": "https://creativecommons.org/licenses/by/4.0/",
-    "confidence": 1.0,
+    "value": "http://creativecommons.org/licenses/by/4.0/legalcode",
+    "url": "https://www.phenxtoolkit.org/resources/download",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
@@ -155,8 +56,8 @@
   {
     "path": "name",
     "value": "PhenX Toolkit",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 1.0,
+    "url": "https://www.phenxtoolkit.org/about/overview",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
@@ -164,17 +65,17 @@
   {
     "path": "url",
     "value": "https://www.phenxtoolkit.org/",
-    "url": "https://www.phenxtoolkit.org/",
-    "confidence": 1.0,
+    "url": "https://www.phenxtoolkit.org/about/overview",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false
   },
   {
     "path": "version",
-    "value": "49.2",
-    "url": "https://www.phenxtoolkit.org/about/releases/157",
-    "confidence": 1.0,
+    "value": "49.5",
+    "url": "https://www.phenxtoolkit.org/about/releases",
+    "confidence": 0.98,
     "source": "pipeline",
     "reviewed": false,
     "auto_reviewed": false

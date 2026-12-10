@@ -1,0 +1,56 @@
+[
+  {
+    "path": "citeAs",
+    "value": "Ragueneau E, Gong C, Sinquin P, Sevilla C, Beavers D, Grentner A, Griss J, Hogue GFJ, Li NT, Matthews L, May B, Milacic M, Mohammadi H, Petryszak R, Rothfels K, Shamovsky V, Stephan R, Tiwari K, Weiser J, Wright A, Gillespie M, Wu G, Stein L, Hermjakob H, D'Eustachio P. The Reactome Knowledgebase 2026. Nucleic Acids Res. 2025 Nov 18. doi: 10.1093/nar/gkaf1223. PubMed .",
+    "url": "https://reactome.org/cite",
+    "confidence": 0.97,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "conformsTo",
+    "value": "http://mlcommons.org/croissant/1.1",
+    "url": "https://reactome.org/",
+    "confidence": 1.0,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "description",
+    "value": "Reactome is a free, open-source, curated and peer-reviewed pathway database.",
+    "url": "https://reactome.org/",
+    "confidence": 0.97,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "license",
+    "value": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://reactome.org/license",
+    "confidence": 0.97,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "name",
+    "value": "Reactome",
+    "url": "https://reactome.org/",
+    "confidence": 0.97,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "url",
+    "value": "https://reactome.org/",
+    "url": "https://reactome.org/",
+    "confidence": 0.97,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  }
+]
