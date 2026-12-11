@@ -1,0 +1,1289 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "arrayShape": "cr:arrayShape",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "containedIn": "cr:containedIn",
+    "cr": "http://mlcommons.org/croissant/",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "description": {
+      "@container": "@language"
+    },
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileProperty": "cr:fileProperty",
+    "fileObject": "cr:fileObject",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isArray": "cr:isArray",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "name": {
+      "@container": "@language"
+    },
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "name": "UniProt",
+  "description": "The Universal Protein Resource (UniProt) is a comprehensive resource for protein sequence and annotation data.",
+  "citeAs": "The UniProt Consortium UniProt: the Universal Protein Knowledgebase in 2025 Nucleic Acids Res. 53:D609–D617 (2025)",
+  "url": "https://www.uniprot.org/",
+  "version": "2026_04",
+  "conformsTo": "http://mlcommons.org/croissant/1.1",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "distribution": [
+    {
+      "@id": "file_befd591a87710ca2",
+      "@type": "cr:FileObject",
+      "name": "List_of_UniProt_accessions_that_have_ProtNLM2_annotations.tsv",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/contrib/UniProt/ProtNLM2/List_of_UniProt_accessions_that_have_ProtNLM2_annotations.tsv",
+      "encodingFormat": "text/tab-separated-values",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_601062aa29d0c2d1",
+      "@type": "cr:FileObject",
+      "name": "keywlist.txt",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/keywlist.txt",
+      "encodingFormat": "text/plain",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_7250605a49acfc31",
+      "@type": "cr:FileObject",
+      "name": "subcell.txt",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/subcell.txt",
+      "encodingFormat": "text/plain",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_30ddb6d5aa4c264e",
+      "@type": "cr:FileObject",
+      "name": "core.owl",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/core.owl",
+      "encodingFormat": "application/owl+xml",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_c4fc420f2a15ea64",
+      "@type": "cr:FileObject",
+      "name": "UPI00000002E4.rdf",
+      "contentUrl": "https://rest.uniprot.org/uniparc/UPI00000002E4.rdf",
+      "encodingFormat": "application/rdf+xml",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_cbbaa6167ca905b0",
+      "@type": "cr:FileObject",
+      "name": "UPI00000002E4.tsv",
+      "contentUrl": "https://rest.uniprot.org/uniparc/UPI00000002E4.tsv",
+      "encodingFormat": "text/tab-separated-values",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_d4a192fd112fbd05",
+      "@type": "cr:FileObject",
+      "name": "P99999.txt",
+      "contentUrl": "https://rest.uniprot.org/uniprotkb/P99999.txt",
+      "encodingFormat": "text/plain",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_da6b224d66d0dc58",
+      "@type": "cr:FileObject",
+      "name": "UniRef100_P99999.tsv",
+      "contentUrl": "https://rest.uniprot.org/uniref/UniRef100_P99999.tsv",
+      "encodingFormat": "text/tab-separated-values",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_9d260f982e018113",
+      "@type": "cr:FileObject",
+      "name": "P99999.fasta",
+      "contentUrl": "https://rest.uniprot.org/uniprotkb/P99999.fasta",
+      "encodingFormat": "text/x-fasta",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_d81879182b112595",
+      "@type": "cr:FileObject",
+      "name": "P99999.gff",
+      "contentUrl": "https://rest.uniprot.org/uniprotkb/P99999.gff",
+      "encodingFormat": "text/x-gff3",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_52eb88da48f984e7",
+      "@type": "cr:FileObject",
+      "name": "UniRef100_P99999.xml",
+      "contentUrl": "https://rest.uniprot.org/uniref/UniRef100_P99999.xml",
+      "encodingFormat": "application/xml",
+      "description": "UniProt release status unknown; the source does not verify this individual asset as the latest in its family"
+    },
+    {
+      "@id": "file_d2b1c78b568d1557",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.dat.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.dat.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_953a033f34814d14",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_6f91bfeb56390d8c",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.xml.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.xml.gz",
+      "encodingFormat": [
+        "application/xml",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_f4122e23df12829a",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot_varsplic.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_62a0506bc4222382",
+      "@type": "cr:FileObject",
+      "name": "uniprot_trembl.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_c54c968c7e6350dd",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.dat.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.dat.gz",
+      "encodingFormat": [
+        "text/plain",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_7cc08b078559ef8b",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_b0752a9fc99f22c7",
+      "@type": "cr:FileObject",
+      "name": "uniprot_sprot.xml.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.xml.gz",
+      "encodingFormat": [
+        "application/xml",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_4f2a7cc2c0a36287",
+      "@type": "cr:FileObject",
+      "name": "uniprot_trembl.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_trembl.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_48ebba81088fbb0d",
+      "@type": "cr:FileObject",
+      "name": "uniref100.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref100/uniref100.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_ea613915a67c3179",
+      "@type": "cr:FileObject",
+      "name": "uniref100.xml.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref100/uniref100.xml.gz",
+      "encodingFormat": [
+        "application/xml",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_f66d83fd211582cb",
+      "@type": "cr:FileObject",
+      "name": "uniref50.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_77bcbad98c49b189",
+      "@type": "cr:FileObject",
+      "name": "uniref50.xml.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.xml.gz",
+      "encodingFormat": [
+        "application/xml",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_5d6cb153013e900c",
+      "@type": "cr:FileObject",
+      "name": "uniref90.fasta.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.fasta.gz",
+      "encodingFormat": [
+        "text/x-fasta",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_92e83d29a5c573fa",
+      "@type": "cr:FileObject",
+      "name": "uniref90.xml.gz",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.xml.gz",
+      "encodingFormat": [
+        "application/xml",
+        "application/gzip"
+      ],
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_c449e4483947030e",
+      "@type": "cr:FileObject",
+      "name": "per-residue.h5",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000000625_83333/per-residue.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_7109d65da2c16cf6",
+      "@type": "cr:FileObject",
+      "name": "per-residue.h5",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000464024_2697049/per-residue.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_e82a65725382f4be",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000000589_10090/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_c329baafbee82ded",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000000625_83333/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_9f2e4727012c79c9",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000001940_6239/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_b7a45f2482f2b7dd",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000002494_10116/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_61573484c3854e7d",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000005640_9606/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_f7bf1bb5dc430a68",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000006548_3702/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_19af0a8763cea497",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000464024_2697049/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_1958a17ff5140f58",
+      "@type": "cr:FileObject",
+      "name": "per-protein.h5",
+      "contentUrl": "https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/uniprot_sprot/per-protein.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current)"
+    },
+    {
+      "@id": "file_bbe014ef2ed64a6d",
+      "@type": "cr:FileObject",
+      "name": "per-residue.h5",
+      "contentUrl": "https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/uniprot_sprot/per-residue.h5",
+      "encodingFormat": "application/x-hdf5",
+      "description": "UniProt release 2026_04 (current); HDF5 signature verified by a bounded range request, but the earlier full-file transfer failed and no internal schema was inspected."
+    }
+  ],
+  "recordSet": [
+    {
+      "@id": "records_file_6f91bfeb56390d8c",
+      "@type": "cr:RecordSet",
+      "name": "UniProtKB Swiss-Prot XML entry (selected XSD fields)",
+      "field": [
+        {
+          "@id": "records_file_6f91bfeb56390d8c/accession",
+          "@type": "cr:Field",
+          "name": "accession",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          },
+          "isArray": true
+        },
+        {
+          "@id": "records_file_6f91bfeb56390d8c/name",
+          "@type": "cr:Field",
+          "name": "name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          },
+          "isArray": true
+        },
+        {
+          "@id": "records_file_6f91bfeb56390d8c/@dataset",
+          "@type": "cr:Field",
+          "name": "dataset",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          }
+        },
+        {
+          "@id": "records_file_6f91bfeb56390d8c/@created",
+          "@type": "cr:Field",
+          "name": "created",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          }
+        },
+        {
+          "@id": "records_file_6f91bfeb56390d8c/@modified",
+          "@type": "cr:Field",
+          "name": "modified",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          }
+        },
+        {
+          "@id": "records_file_6f91bfeb56390d8c/@version",
+          "@type": "cr:Field",
+          "name": "version",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "file_6f91bfeb56390d8c"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "records_file_ea613915a67c3179",
+      "@type": "cr:RecordSet",
+      "name": "UniRef100 XML entry",
+      "field": [
+        {
+          "@id": "records_file_ea613915a67c3179/name",
+          "@type": "cr:Field",
+          "name": "name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          }
+        },
+        {
+          "@id": "records_file_ea613915a67c3179/property",
+          "@type": "cr:Field",
+          "name": "property",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_ea613915a67c3179/property/@type",
+              "@type": "cr:Field",
+              "name": "type",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              }
+            },
+            {
+              "@id": "records_file_ea613915a67c3179/property/@value",
+              "@type": "cr:Field",
+              "name": "value",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_ea613915a67c3179/representativeMember",
+          "@type": "cr:Field",
+          "name": "representativeMember",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_ea613915a67c3179/representativeMember/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_ea613915a67c3179/representativeMember/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_ea613915a67c3179/representativeMember/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_ea613915a67c3179"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_ea613915a67c3179/representativeMember/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_ea613915a67c3179"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_ea613915a67c3179/representativeMember/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_ea613915a67c3179/representativeMember/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_ea613915a67c3179/representativeMember/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "records_file_ea613915a67c3179/member",
+          "@type": "cr:Field",
+          "name": "member",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_ea613915a67c3179/member/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_ea613915a67c3179/member/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_ea613915a67c3179/member/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_ea613915a67c3179"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_ea613915a67c3179/member/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_ea613915a67c3179"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_ea613915a67c3179/member/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_ea613915a67c3179/member/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_ea613915a67c3179"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_ea613915a67c3179/member/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_ea613915a67c3179"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_ea613915a67c3179/@id",
+          "@type": "cr:Field",
+          "name": "id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          }
+        },
+        {
+          "@id": "records_file_ea613915a67c3179/@updated",
+          "@type": "cr:Field",
+          "name": "updated",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_ea613915a67c3179"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "records_file_77bcbad98c49b189",
+      "@type": "cr:RecordSet",
+      "name": "UniRef50 XML entry",
+      "field": [
+        {
+          "@id": "records_file_77bcbad98c49b189/name",
+          "@type": "cr:Field",
+          "name": "name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          }
+        },
+        {
+          "@id": "records_file_77bcbad98c49b189/property",
+          "@type": "cr:Field",
+          "name": "property",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_77bcbad98c49b189/property/@type",
+              "@type": "cr:Field",
+              "name": "type",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              }
+            },
+            {
+              "@id": "records_file_77bcbad98c49b189/property/@value",
+              "@type": "cr:Field",
+              "name": "value",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_77bcbad98c49b189/representativeMember",
+          "@type": "cr:Field",
+          "name": "representativeMember",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_77bcbad98c49b189"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_77bcbad98c49b189"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_77bcbad98c49b189/representativeMember/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_77bcbad98c49b189/representativeMember/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "records_file_77bcbad98c49b189/member",
+          "@type": "cr:Field",
+          "name": "member",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_77bcbad98c49b189/member/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_77bcbad98c49b189/member/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_77bcbad98c49b189/member/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_77bcbad98c49b189"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_77bcbad98c49b189/member/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_77bcbad98c49b189"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_77bcbad98c49b189/member/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_77bcbad98c49b189/member/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_77bcbad98c49b189"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_77bcbad98c49b189/member/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_77bcbad98c49b189"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_77bcbad98c49b189/@id",
+          "@type": "cr:Field",
+          "name": "id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          }
+        },
+        {
+          "@id": "records_file_77bcbad98c49b189/@updated",
+          "@type": "cr:Field",
+          "name": "updated",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_77bcbad98c49b189"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@id": "records_file_92e83d29a5c573fa",
+      "@type": "cr:RecordSet",
+      "name": "UniRef90 XML entry",
+      "field": [
+        {
+          "@id": "records_file_92e83d29a5c573fa/name",
+          "@type": "cr:Field",
+          "name": "name",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          }
+        },
+        {
+          "@id": "records_file_92e83d29a5c573fa/property",
+          "@type": "cr:Field",
+          "name": "property",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_92e83d29a5c573fa/property/@type",
+              "@type": "cr:Field",
+              "name": "type",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              }
+            },
+            {
+              "@id": "records_file_92e83d29a5c573fa/property/@value",
+              "@type": "cr:Field",
+              "name": "value",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_92e83d29a5c573fa/representativeMember",
+          "@type": "cr:Field",
+          "name": "representativeMember",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_92e83d29a5c573fa"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_92e83d29a5c573fa"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_92e83d29a5c573fa/representativeMember/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_92e83d29a5c573fa/representativeMember/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@id": "records_file_92e83d29a5c573fa/member",
+          "@type": "cr:Field",
+          "name": "member",
+          "dataType": "sc:Thing",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          },
+          "subField": [
+            {
+              "@id": "records_file_92e83d29a5c573fa/member/dbReference",
+              "@type": "cr:Field",
+              "name": "dbReference",
+              "dataType": "sc:Thing",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              },
+              "subField": [
+                {
+                  "@id": "records_file_92e83d29a5c573fa/member/dbReference/property",
+                  "@type": "cr:Field",
+                  "name": "property",
+                  "dataType": "sc:Thing",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  },
+                  "subField": [
+                    {
+                      "@id": "records_file_92e83d29a5c573fa/member/dbReference/property/@type",
+                      "@type": "cr:Field",
+                      "name": "type",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_92e83d29a5c573fa"
+                        }
+                      }
+                    },
+                    {
+                      "@id": "records_file_92e83d29a5c573fa/member/dbReference/property/@value",
+                      "@type": "cr:Field",
+                      "name": "value",
+                      "dataType": "sc:Text",
+                      "source": {
+                        "fileObject": {
+                          "@id": "file_92e83d29a5c573fa"
+                        }
+                      }
+                    }
+                  ],
+                  "isArray": true
+                },
+                {
+                  "@id": "records_file_92e83d29a5c573fa/member/dbReference/@type",
+                  "@type": "cr:Field",
+                  "name": "type",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  }
+                },
+                {
+                  "@id": "records_file_92e83d29a5c573fa/member/dbReference/@id",
+                  "@type": "cr:Field",
+                  "name": "id",
+                  "dataType": "sc:Text",
+                  "source": {
+                    "fileObject": {
+                      "@id": "file_92e83d29a5c573fa"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "@id": "records_file_92e83d29a5c573fa/member/sequence",
+              "@type": "cr:Field",
+              "name": "sequence",
+              "dataType": "sc:Text",
+              "source": {
+                "fileObject": {
+                  "@id": "file_92e83d29a5c573fa"
+                }
+              }
+            }
+          ],
+          "isArray": true
+        },
+        {
+          "@id": "records_file_92e83d29a5c573fa/@id",
+          "@type": "cr:Field",
+          "name": "id",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          }
+        },
+        {
+          "@id": "records_file_92e83d29a5c573fa/@updated",
+          "@type": "cr:Field",
+          "name": "updated",
+          "dataType": "sc:Date",
+          "source": {
+            "fileObject": {
+              "@id": "file_92e83d29a5c573fa"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "dct:provenance": "Metadata crawl: 43 rendered pages from both configured metadata roots (depth 1), 3542 page links counted with duplicates; exact name, description, citation and license were verified against the rendered pages. Name, canonical dataset homepage and release 2026_04 come from https://www.uniprot.org/ reached from https://www.uniprot.org/help/about; description quotes https://www.uniprot.org/help/about verbatim. The 2025 citation text quotes https://www.uniprot.org/help/publications verbatim; this fully specified earlier publication was used rather than filling in currently unavailable 2027 volume or pages. https://www.uniprot.org/help/license expressly links CC BY 4.0, applying to copyrightable parts of the databases; its disclaimer does not grant unrestricted rights to other material. Croissant 1.1 conformsTo is a specification constant rather than a source claim. Dataset-wide datePublished, an explicit dataset-level conditionsOfAccess statement, and other unsupported optional metadata are omitted. The source's 2026_04 version label is not semantic versioning; retain its exact form despite the validator's recommendation. Download discovery independently crawled all four download roots and 73 other successfully rendered pages (depth 1), finding 46 unique data/graph URLs in 50 link occurrences. Five linked PDF documentation/certificate/preprint files and a release-notes text file were excluded as non-data. The page https://www.uniprot.org/uniparc?query=* failed with an HTTP/2 protocol error. UniProt's download page links extensive FTP directory branches (including taxonomic divisions, proteomes, UniParc, RDF and previous releases) that were not fully inventoried: their directory listings on another origin are not traversed by this same-origin depth-1 crawler; the 46 URLs are the qualifying directly linked public assets, not a complete inventory of all UniProt holdings. Extensionless generated REST exports also cannot be captured by the configured file-extension filter. https://ftp.ebi.ac.uk/pub/contrib/UniProt/ProtNLM2/List_of_UniProt_accessions_that_have_ProtNLM2_annotations.tsv: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/keywlist.txt: parser found no unambiguous multi-column record structure. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/subcell.txt: parser found no unambiguous multi-column record structure. https://ftp.uniprot.org/pub/databases/uniprot/current_release/rdf/core.owl: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://rest.uniprot.org/uniparc/UPI00000002E4.rdf: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniparc/UPI00000002E4.tsv: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniprotkb/P99999.txt: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniref/UniRef100_P99999.tsv: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniprotkb/P99999.fasta: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniprotkb/P99999.gff: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://rest.uniprot.org/uniref/UniRef100_P99999.xml: the source does not verify this individual asset as the latest in its family; unstable tmp path if present; schema/header intentionally not inspected. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.dat.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.xml.gz: decompressed XML exceeds safe 2 GB in-memory inspection budget. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot_varsplic.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.dat.gz: verified 117731845935 bytes from 200 full-response Content-Length: 117731845935; not downloaded or represented without verified format evidence. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_trembl.xml.gz: verified 137044130749 bytes from 200 full-response Content-Length: 137044130749; not downloaded or represented without verified format evidence. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.dat.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_sprot.xml.gz: decompressed XML exceeds safe 2 GB in-memory inspection budget. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_trembl.dat.gz: verified 117731845935 bytes from 200 full-response Content-Length: 117731845935; not downloaded or represented without verified format evidence. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_trembl.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/knowledgebase/complete/uniprot_trembl.xml.gz: verified 137044130749 bytes from 200 full-response Content-Length: 137044130749; not downloaded or represented without verified format evidence. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref100/uniref100.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref100/uniref100.xml.gz: XML parser reads the whole file into memory; export exceeds the safe 2 GB in-memory inspection budget. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.xml.gz: XML parser reads the whole file into memory; export exceeds the safe 2 GB in-memory inspection budget. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.fasta.gz: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.xml.gz: XML parser reads the whole file into memory; export exceeds the safe 2 GB in-memory inspection budget. https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000000589_10090/per-residue.h5: download_failed_curl_28; 052M    0     0   868k      0  7:32:04  0:59:59  6:32:05 1841k\n 13 22.4G   13 3054M    0     0   868k      0  7:31:55  1:00:00  6:31:55 1906k\ncurl: (28) Operation timed out after 3600000 milliseconds with 3202911777 out of 24124876032 bytes received https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000000625_83333/per-residue.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000001940_6239/per-residue.h5: download_failed_curl_7;     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 109 ms: Could not connect to server https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000002494_10116/per-residue.h5: download_failed_curl_28; 403M    0     0   968k      0  6:36:58  0:59:59  5:36:59 1955k\n 15 21.9G   15 3403M    0     0   968k      0  6:36:59  1:00:00  5:36:59 2408k\ncurl: (28) Operation timed out after 3600000 milliseconds with 3569215777 out of 23615587856 bytes received https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000005640_9606/per-residue.h5: download_failed_curl_7;     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 252 ms: Could not connect to server https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000006548_3702/per-residue.h5: download_failed_curl_7;     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 461 ms: Could not connect to server https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000464024_2697049/per-residue.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/uniprot_sprot/per-residue.h5: download_failed_curl_7;     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\n  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0\ncurl: (7) Failed to connect to ftp.ebi.ac.uk port 443 after 105 ms: Could not connect to server https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000000589_10090/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000000625_83333/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000001940_6239/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000002494_10116/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000005640_9606/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000006548_3702/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/UP000464024_2697049/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/embeddings/uniprot_sprot/per-protein.h5: no trustworthy Croissant 1.1 executable record/field mapping established for this format; format verified but recordSet omitted. https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/uniprot_sprot/per-residue.h5: HDF5 signature verified from HTTP 206 bytes 0-7 after failed full transfer (curl 7); represented with no hash or unverified recordSet; not counted as a completed download. https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot_sprot.xml.gz: schema-descriptive XML entry fields come from the publisher's current-release XSD https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/uniprot.xsd; field sources reference the XML FileObject without XPath or executable XML selectors (not supported by Croissant 1.1). The full-data XML parser was not run because it reads multi-gigabyte XML entirely into memory; only XSD-supported fields are represented, not validated row by row. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref100/uniref100.xml.gz: schema-descriptive XML entry fields come from the publisher's current-release XSD https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref100/uniref.xsd; field sources reference the XML FileObject without XPath or executable XML selectors (not supported by Croissant 1.1). The full-data XML parser was not run because it reads multi-gigabyte XML entirely into memory; only XSD-supported fields are represented, not validated row by row. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref50/uniref50.xml.gz: schema-descriptive XML entry fields come from the publisher's current-release XSD https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref100/uniref.xsd; field sources reference the XML FileObject without XPath or executable XML selectors (not supported by Croissant 1.1). The full-data XML parser was not run because it reads multi-gigabyte XML entirely into memory; only XSD-supported fields are represented, not validated row by row. https://ftp.uniprot.org/pub/databases/uniprot/uniref/uniref90/uniref90.xml.gz: schema-descriptive XML entry fields come from the publisher's current-release XSD https://ftp.uniprot.org/pub/databases/uniprot/current_release/uniref/uniref100/uniref.xsd; field sources reference the XML FileObject without XPath or executable XML selectors (not supported by Croissant 1.1). The full-data XML parser was not run because it reads multi-gigabyte XML entirely into memory; only XSD-supported fields are represented, not validated row by row. isLiveDataset=true is supported by the changing UniProt releases and release archive on https://www.uniprot.org/ reached from the configured metadata roots. Mutable current_release URLs have no claimed file checksum; no hash is invented. The publisher's separately linked UniRef100, UniRef90 and UniRef50 XSD files were downloaded and verified byte-identical (SHA-256 c8e9b15ed7294863e7672320a3c1126db2ecdfcf291614e07f2a94782f712ae5); the evidence records each family's own authoritative XSD URL. Nested sequence attributes in the UniRef XSD and complex UniProtKB elements not represented in recordSet remain unmodeled; no field claims a nonexistent XML selector. https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000000625_83333/per-residue.h5: bounded URL response recheck was inconclusive (HTTP 0, curl exit 7); file remains represented from its earlier verified successful download or signature probe. The modeled XML entry fields lack a coherent country/state/city or latitude/longitude grouping, so no unsupported GeoCoordinates hierarchy was added. The bounded full-file attempts for https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/UP000006548_3702/per-residue.h5 and https://ftp.ebi.ac.uk/pub/contrib/UniProt/embeddings/current_release/uniprot_sprot/per-residue.h5 had unknown total sizes (neither a reliable HEAD Content-Length nor a 206 Content-Range total); each full attempt failed to connect without downloading the file. The latter subsequently yielded only an eight-byte HTTP 206 HDF5 signature, not a completed download. For the current UniProtKB .dat.gz assets, text/plain is an inner-filename (.dat) inference supported by a readable gzip prefix, not a parsed flat-file schema; no recordSet was inferred.",
+  "isLiveDataset": true
+}

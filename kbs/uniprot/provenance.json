@@ -1,0 +1,74 @@
+[
+  {
+    "path": "citeAs",
+    "value": "The UniProt Consortium UniProt: the Universal Protein Knowledgebase in 2025 Nucleic Acids Res. 53:D609–D617 (2025)",
+    "url": "https://www.uniprot.org/help/publications",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "conformsTo",
+    "value": "http://mlcommons.org/croissant/1.1",
+    "url": "https://www.uniprot.org/help/about",
+    "confidence": 0.0,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "description",
+    "value": "The Universal Protein Resource (UniProt) is a comprehensive resource for protein sequence and annotation data.",
+    "url": "https://www.uniprot.org/help/about",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "isLiveDataset",
+    "value": "true",
+    "url": "https://www.uniprot.org/",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "license",
+    "value": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.uniprot.org/help/license",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "name",
+    "value": "UniProt",
+    "url": "https://www.uniprot.org/",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "url",
+    "value": "https://www.uniprot.org/",
+    "url": "https://www.uniprot.org/",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "version",
+    "value": "2026_04",
+    "url": "https://www.uniprot.org/",
+    "confidence": 0.99,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  }
+]

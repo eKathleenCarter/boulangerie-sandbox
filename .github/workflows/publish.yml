@@ -54,7 +54,7 @@ jobs:
 
       - name: Build site
         env:
-          BOULANGERIE_PREVIEW_NOTE: "Built from the pipeline database of 2026-12-08 (robo_croissant.db), for reviewing pipeline drift. The forms are off on this copy."
+          BOULANGERIE_PREVIEW_NOTE: "Built from the pipeline database of 2026-12-11 (robo_croissant.db: the Dec 8 run plus Gene Ontology, MSigDB and UniProt), for reviewing pipeline drift. The forms are off on this copy."
         run: uv run boulangerie build-site --out _site
 
       - uses: actions/upload-pages-artifact@v3

@@ -1,0 +1,65 @@
+[
+  {
+    "path": "citeAs",
+    "value": "The Gene Ontology Consortium. The Gene Ontology knowledgebase in 2026. Nucleic Acids Res. 2025 Dec 18;gkaf1292. DOI: 10.1093/nar/gkaf1292",
+    "url": "https://www.geneontology.org/docs/go-citation-policy/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "conformsTo",
+    "value": "http://mlcommons.org/croissant/1.1",
+    "url": "https://www.geneontology.org/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "description",
+    "value": "The Gene Ontology (GO) knowledgebase is the world’s largest source of information on the functions of genes.",
+    "url": "https://www.geneontology.org/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "license",
+    "value": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.geneontology.org/docs/go-citation-policy/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "name",
+    "value": "The Gene Ontology Resource",
+    "url": "https://www.geneontology.org/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "url",
+    "value": "https://www.geneontology.org/",
+    "url": "https://www.geneontology.org/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "version",
+    "value": "2026-08-05",
+    "url": "https://www.geneontology.org/",
+    "confidence": 0.95,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  }
+]

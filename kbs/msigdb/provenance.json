@@ -1,0 +1,56 @@
+[
+  {
+    "path": "conditionsOfAccess",
+    "value": "Please register to download the GSEA software and the MSigDB gene sets, and to use our web tools.",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "confidence": 0.98,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "conformsTo",
+    "value": "http://mlcommons.org/croissant/1.1",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "confidence": 0.75,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "description",
+    "value": "The Molecular Signatures Database (MSigDB) is a resource of tens of thousands of annotated gene sets for use with GSEA software, divided into Human and Mouse collections.",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "confidence": 0.98,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "license",
+    "value": "http://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb_license_terms.jsp",
+    "confidence": 0.98,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "name",
+    "value": "Molecular Signatures Database",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "confidence": 0.98,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  },
+  {
+    "path": "url",
+    "value": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "url": "https://www.gsea-msigdb.org/gsea/msigdb/",
+    "confidence": 0.98,
+    "source": "pipeline",
+    "reviewed": false,
+    "auto_reviewed": false
+  }
+]
